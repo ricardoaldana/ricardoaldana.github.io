@@ -16,7 +16,7 @@ aside :focus-visible{outline-color:white}aside .brand:hover{text-decoration:none
 .saltar{position:fixed;top:-100px;left:12px;z-index:10;background:white;padding:10px}
 .saltar:focus{top:12px}main:focus{outline:none}
 main{margin-left:var(--side);display:flex;flex-direction:column;min-height:100svh}
-.brand img{display:block;width:72px;margin:-21px 0 -3px -6px}
+.brand img{display:block;width:54px;margin:-21px 0 10px -6px}
 main>.tm:first-of-type,main>.abertura{padding:clamp(38px,4vw,80px) 33% clamp(38px,4vw,80px) 5%;background-size:23%;background-position:94% 50%}
 main h1{font:normal clamp(40px,3.7vw,72px)/1.09 Georgia,serif;letter-spacing:-.037em;text-wrap:balance;margin:16px 0 21px;color:inherit}
 main>.tm p{max-width:68ch;text-wrap:pretty}
