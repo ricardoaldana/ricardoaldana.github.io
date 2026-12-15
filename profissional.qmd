@@ -65,74 +65,94 @@ title: "Perfil profissional"
 <figcaption><span>O que a equipe aprende orienta o próximo ciclo.</span></figcaption>
 </figure>
 </section>
-<section class="recursos"><span class="area">Como construo soluções</span>
 
+<section class="recursos">
+<span class="area">Como construo soluções</span>
 <h2>Ferramentas de trabalho</h2>
 
-<p class="lead">Para reduzir o retrabalho, por exemplo, posso combinar a revisão do fluxo com a prática supervisionada. Para avaliar o efeito da mudança, comparo a taxa de retrabalho antes e depois da intervenção.</p>
+<p class="lead">Uma equipe pode vender mais e perder clientes. Pode atender mais rápido e resolver menos. Por isso, leio o scorecard da operação com quem faz o trabalho. Juntos, decidimos o que testar e quais indicadores acompanhar para saber se estamos mais perto do objetivo do negócio.</p>
 
 <ul class="grid">
-
 <li>
 <h3>Estratégia e desenvolvimento organizacional</h3>
-<p>Uso diagnósticos de cultura e clima, mapeamento de processos e gestão da mudança para identificar o que facilita ou dificulta a execução da estratégia.</p></li>
-
+<p>Quando a estratégia muda, o que precisa mudar na rotina? Cruzo pesquisas de clima e cultura com o mapeamento dos processos para entender como as decisões chegam às equipes e onde a execução encontra obstáculos.</p>
+</li>
 <li>
 <h3>Liderança, talentos e desempenho</h3>
-<p>Traduzo metas da operação em critérios de desempenho. Com as lideranças, uso avaliações e conversas de feedback para orientar o desenvolvimento das equipes e planejar a sucessão.</p></li>
-
+<p>Com as lideranças, traduzo metas em critérios de desempenho. Nas conversas de feedback e sucessão, procuro entender o que cada pessoa já faz bem e que experiências podem prepará-la para o próximo desafio.</p>
+</li>
 <li>
 <h3>Aprendizagem e educação corporativa</h3>
-<p>Estruturo universidades corporativas, trilhas de aprendizagem e programas de formação de multiplicadores. Acompanho como as pessoas aplicam o que aprenderam e o que muda nos indicadores da operação.</p></li>
-
+<p>Parto das decisões que as pessoas precisam tomar no trabalho. É com elas em mente que estruturo trilhas de aprendizagem, formo multiplicadores e desenvolvo universidades corporativas.</p>
+</li>
 <li>
 <h3>Conhecimento, dados e tecnologia</h3>
-<p>Combino gestão do conhecimento, People Analytics e sistemas de RH para apoiar decisões. Investigo como a inteligência artificial pode ajudar as equipes a analisar dados e compartilhar o que aprendem.</p></li>
+<p>Uma equipe encontra uma solução. Como fazer esse conhecimento chegar às demais? Combino gestão do conhecimento, People Analytics e sistemas de RH. Investigo como a inteligência artificial pode apoiar essa troca.</p>
+</li>
 </ul>
 </section>
-<section class="caso"><span class="area">Sutherland · Integração de novos profissionais</span>
 
+<section class="caso">
+<span class="area">Sutherland · Integração de novos profissionais</span>
 <h2>Da aprendizagem à certificação na operação</h2>
 
-<p class="lead">Na Sutherland, a certificação dependia do desempenho em condições reais de trabalho. Após a aprovação nos módulos de formação, cada profissional precisava manter os padrões mínimos de qualidade durante todo o período de avaliação.</p>
-<div class="dado"><strong>98%</strong>
-<p>dos profissionais contratados que iniciaram o treinamento obtiveram a licença para operar <span>(<em>License to Operate</em>, LTO).</span></p></div>
+<p class="lead">Na Sutherland, atuei na integração e na formação técnica de novos profissionais. A aprovação no último módulo dava acesso à operação. A licença vinha depois, quando cada pessoa demonstrava, no trabalho, que conseguia manter os padrões mínimos de qualidade ao longo do período de avaliação.</p>
 
-<figure class="etapas"><figcaption>Cada etapa era pré-requisito para a seguinte.</figcaption>
+<div class="dado">
+<strong>98%</strong>
+<p>dos profissionais contratados que iniciaram o treinamento obtiveram a licença para operar <span>(<em>License to Operate</em>, LTO).</span></p>
+</div>
+
+<figure class="etapas">
+<figcaption>Cada etapa era pré-requisito para a seguinte.</figcaption>
 <ol>
 <li><b>01</b><span>Permanecer no programa</span></li>
 <li><b>02</b><span>Demonstrar conhecimentos</span></li>
 <li><b>03</b><span>Passar em cada módulo</span></li>
 <li><b>04</b><span>Atuar na operação</span></li>
 <li><b>05</b><span>Sustentar a qualidade</span></li>
-<li><b aria-hidden="true">✓</b><span>LTO</span></li></ol></figure>
+<li><b aria-hidden="true">✓</b><span>LTO</span></li>
+</ol>
+</figure>
 
 <p class="empresa">A Sutherland é uma multinacional de consultoria e transformação digital. Em <a href="https://www.sutherlandglobal.com/wp-content/uploads/sites/2/Sutherland-Overview-1.pdf#page=2">2024, a empresa informava mais de 52 mil colaboradores</a> no mundo.</p>
 </section>
-<section class="evidencia"><span class="area">Experiência aplicada</span>
+
+<section class="evidencia">
+<span class="area">Experiência aplicada</span>
 <h2>Resultados em diferentes organizações</h2>
-<p class="lead">Uma seleção de indicadores de projetos e iniciativas dos quais participei ao longo da minha trajetória profissional.</p>
+<p class="lead">Nos projetos de que participei, acompanhamos o engajamento das equipes, a percepção sobre o ambiente de trabalho o tempo de formação e a capacidade de formar instrutores.</p>
+
 <ul class="metrics">
-<li><strong>98%</strong>Engajamento no ciclo de gestão de desempenho.<small>Funcional Health Tech</small></li>
-<li><strong>89%</strong>Favorabilidade na dimensão Cultura e Ambiente da pesquisa interna de colaboradores.<small>Funcional Health Tech</small></li>
-<li><strong>+35%</strong>Aumento do engajamento na Academia de Líderes.<small>GVT</small></li>
-<li><strong>+20 p.p.</strong>Aumento da favorabilidade na pesquisa de clima da área de Desenvolvimento Humano e Organizacional.<small>GVT</small></li>
-<li><strong>−20%</strong>Redução do tempo de formação de novos consultores.<small>TIM Brasil</small></li>
-<li><strong>15 → 60</strong>Ampliação da capacidade de formação de instrutores das áreas de atendimento e suporte.<small>TIM Brasil</small></li></ul>
+<li><strong>98%</strong>de engajamento no ciclo de gestão de desempenho.<small>Funcional Health Tech</small></li>
+<li><strong>89%</strong>de favorabilidade na dimensão Cultura e Ambiente da pesquisa interna.<small>Funcional Health Tech</small></li>
+<li><strong>+35%</strong>no engajamento na Academia de Líderes.<small>GVT</small></li>
+<li><strong>+20 p.p.</strong>na favorabilidade da pesquisa de clima da área de DHO.<small>GVT</small></li>
+<li><strong>−20%</strong>no tempo de formação de novos consultores.<small>TIM Brasil</small></li>
+<li><strong>15 → 60</strong>Capacidade de formação de instrutores de atendimento e suporte.<small>TIM Brasil</small></li>
+</ul>
 </section>
-<section class="historia"><span class="area">Experiência</span>
-<h2>Onde construí minha experiência</h2>
-<p class="lead">Minha trajetória combina consultoria e atuação em estruturas corporativas, em diferentes setores, culturas e contextos de negócio.</p>
+
+<section class="historia">
+<span class="area">Trajetória profissional</span>
+<h2>Dois olhares sobre o trabalho</h2>
+<p class="lead">De 1994 a 2014, trabalhei em consultoria. De 2014 a 2024, integrei equipes de RH e desenvolvimento nas empresas. Na consultoria, aprendi a reconhecer padrões entre negócios diferentes. Dentro das empresas, acompanhei de perto o que mudava na rotina das equipes meses depois de uma decisão.</p>
+
 <ul class="timeline">
-<li><b>Building 8</b><span>Consultoria em desenvolvimento e transformação organizacional, diagnóstico e construção de soluções de gestão de pessoas.</span></li>
-<li><b>Funcional Health Tech</b><span>Cultura organizacional, gestão de desempenho, educação corporativa, People Analytics e tecnologias aplicadas à gestão de pessoas.</span></li>
-<li><b>Sutherland</b><span>Implantação de operações, formação técnica, integração de novos profissionais e processos de certificação internacional.</span></li>
-<li><b>GVT</b><span>Educação executiva, desenvolvimento de lideranças, sucessão, gestão de desempenho e clima organizacional.</span></li>
-<li><b>TIM Brasil</b><span>Formação de instrutores e desenvolvimento de equipes comerciais, de atendimento ao cliente e de suporte.</span></li></ul>
+<li><b>Building 8</b><span>Consultoria em desenvolvimento e transformação organizacional, do diagnóstico à construção de soluções com as equipes.</span></li>
+<li><b>Funcional Health Tech</b><span>Cultura, gestão de desempenho, educação corporativa, People Analytics e tecnologia aplicada à gestão de pessoas.</span></li>
+<li><b>Sutherland</b><span>Implantação de operações, integração, formação técnica e certificação internacional de novos profissionais.</span></li>
+<li><b>GVT</b><span>Educação executiva, desenvolvimento de lideranças, sucessão, desempenho e clima organizacional.</span></li>
+<li><b>TIM Brasil</b><span>Formação de instrutores e desenvolvimento de equipes comerciais, de atendimento e de suporte.</span></li>
+</ul>
 </section>
-<section class="pesquisa"><span class="area">Prática e pesquisa</span>
+
+<section class="pesquisa">
+<span class="area">Prática e pesquisa</span>
 <h2>Da experiência à pesquisa. Da pesquisa à prática.</h2>
-<p class="lead">As questões que encontro nas organizações alimentam minha atividade de pesquisa. A produção científica, por sua vez, amplia meu repertório, permite questionar hipóteses e orienta a escolha de métodos e a avaliação dos resultados.</p>
-<p>É nessa relação contínua entre investigar, aplicar e aprender que desenvolvo minha prática profissional.</p><a class="cta" href="/academico.html">Conheça meu perfil acadêmico →</a>
-</section></div>
+<p class="lead">O que uma equipe aprende hoje pode mudar a estratégia da organização amanhã? E como as decisões da organização mudam o que as pessoas têm oportunidade de aprender?</p>
+<p>Hoje, concilio consultoria e pesquisa. No Lab ENGIN da UFSC, investigo inteligência artificial na gestão de pessoas e o papel das universidades corporativas. Volto ao trabalho com novas perguntas e, às vezes, com razões para rever o que eu julgava saber.</p>
+<a class="cta" href="/academico.html">Conheça meu perfil acadêmico →</a>
+</section>
+</div>
 ```
