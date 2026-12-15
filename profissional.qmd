@@ -5,50 +5,93 @@ title: "Perfil profissional"
 ```{=html}
 <div class="tm tm-claro">
 <p><span class="tm-tag">Sobre · Perfil profissional</span></p>
-<h1 id="aprendizagem-no-trabalho-e-desempenho-das-equipes">Aprendizagem no trabalho e desempenho das equipes</h1>
-<p>Começo pelo resultado que a equipe precisa entregar. A partir dele, identifico o que as pessoas precisam aprender e o que a organização precisa mudar.</p>
-</div>
-<div class="miolo">
-<h2 id="quando-um-profissional-está-pronto-para-operar">Quando um profissional está pronto para operar?</h2>
-<div class="tm tm-numero">
-<p><strong>98%</strong></p>
-<p>dos contratados que iniciaram o treinamento obtiveram a licença para operar (<em>License to Operate</em>, LTO).</p>
-<p><span class="tm-fonte">Indicador de certificação do programa de integração</span></p>
-</div>
-<p>Em um programa de integração, cada participante precisava permanecer no treinamento, demonstrar os conhecimentos exigidos e ser aprovado em cada módulo. Na operação, a equipe acompanhava a qualidade do trabalho. A licença dependia da manutenção dos padrões mínimos ao longo do período de avaliação.</p>
-<h2 id="campos-de-atuação">Campos de atuação</h2>
-<div class="campos">
-<ul>
-<li><strong>Estratégia e desenvolvimento organizacional</strong> Diagnóstico, cultura, clima e gestão da mudança. Examino como a estrutura e os processos favorecem ou limitam a execução da estratégia.</li>
-<li><strong>Liderança, talentos e desempenho</strong> Desenvolvimento de líderes, sucessão e gestão de talentos. Trabalho com critérios de desempenho, avaliação e práticas de feedback.</li>
-<li><strong>Aprendizagem e educação corporativa</strong> Universidades corporativas, trilhas de aprendizagem e formação de multiplicadores. Avalio como o aprendizado se traduz em desempenho.</li>
-<li><strong>Conhecimento, dados e tecnologia</strong> Gestão do conhecimento, People Analytics e sistemas de RH. Investigo aplicações de inteligência artificial na gestão de pessoas.</li>
+
+<h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
+
+<p>Parto das metas do negócio.<br>Meço o avanço no scorecard da operação.</p></div><div class="pf">
+<section class="metodo"><span class="area">Como trabalho</span>
+
+<h2>Da meta à rotina da equipe</h2>
+
+<p class="lead">Se o objetivo do negócio é reduzir custos, um dos indicadores que acompanho é a taxa de retrabalho. Investigo onde os erros se repetem e por quê. Com a equipe, avalio o que precisa mudar no processo, o que as pessoas precisam aprender e onde a tecnologia pode ajudar.</p>
+
+<figure class="flux" aria-label="Ciclo de melhoria contínua">
+<ol>
+<li data-num="01"><span>Definir a meta</span><span>Meta</span></li>
+<li data-num="02"><span>Diagnosticar as causas</span><span>Causas</span></li>
+<li data-num="03"><span>Testar soluções</span><span>Teste</span></li>
+<li data-num="04"><span>Medir o resultado</span><span>Medição</span></li>
+<li data-num="05"><span>Ajustar a prática</span><span>Ajuste</span></li></ol>
+<figcaption><span>O que aprendemos orienta o próximo ciclo</span></figcaption></figure>
+</section>
+<section class="recursos"><span class="area">Como construo soluções</span>
+
+<h2>Ferramentas de trabalho</h2>
+
+<p class="lead">Nesse exemplo, posso combinar a revisão do fluxo com a prática supervisionada. Para avaliar o efeito da mudança, comparo a taxa de retrabalho antes e depois da intervenção.</p>
+
+<ul class="grid">
+
+<li>
+<h3>Estratégia e desenvolvimento organizacional</h3>
+<p>Uso diagnósticos de cultura e clima, mapeamento de processos e gestão da mudança para identificar o que facilita ou dificulta a execução da estratégia.</p></li>
+
+<li>
+<h3>Liderança, talentos e desempenho</h3>
+<p>Traduzo metas da operação em critérios de desempenho. Com as lideranças, uso avaliações e conversas de feedback para orientar o desenvolvimento das equipes e planejar a sucessão.</p></li>
+
+<li>
+<h3>Aprendizagem e educação corporativa</h3>
+<p>Estruturo universidades corporativas, trilhas de aprendizagem e programas de formação de multiplicadores. Acompanho como as pessoas aplicam o que aprenderam e o que muda nos indicadores da operação.</p></li>
+
+<li>
+<h3>Conhecimento, dados e tecnologia</h3>
+<p>Combino gestão do conhecimento, People Analytics e sistemas de RH para apoiar decisões. Investigo como a inteligência artificial pode ajudar as equipes a analisar dados e compartilhar o que aprendem.</p></li>
 </ul>
-</div>
-<h2 id="trajetória-profissional">Trajetória profissional</h2>
-<div class="trajetoria">
-<ul>
-<li><strong>Building 8</strong> Consultoria em desenvolvimento e transformação organizacional.</li>
-<li><strong>Funcional Health Tech</strong> Cultura, gestão do desempenho, educação corporativa, People Analytics e tecnologia de RH.</li>
-<li><strong>Sutherland</strong> Implantação de operações, formação técnica, integração de novos profissionais e certificação internacional.</li>
-<li><strong>GVT</strong> Educação executiva, desenvolvimento de lideranças, sucessão, desempenho e clima organizacional.</li>
-<li><strong>TIM Brasil</strong> Formação de instrutores e desenvolvimento de equipes comerciais, de atendimento e de suporte.</li>
-</ul>
-</div>
-<h2 id="outros-resultados-selecionados">Outros resultados selecionados</h2>
-<p>Indicadores de iniciativas das quais participei em diferentes organizações.</p>
-<div class="outros">
-<ul>
-<li><strong>98%</strong> de engajamento no ciclo de desempenho da Funcional Health Tech.</li>
-<li><strong>89%</strong> de favorabilidade na dimensão Cultura e Ambiente da pesquisa interna da Funcional Health Tech.</li>
-<li><strong>+35%</strong> Engajamento na Academia de Líderes da GVT.</li>
-<li><strong>+20 p.p.</strong> Favorabilidade na pesquisa de clima da área de DHO da GVT.</li>
-<li><strong>−20%</strong> Tempo de formação de novos consultores na TIM Brasil.</li>
-<li><strong>15 para 60</strong> Capacidade de formação de instrutores de atendimento e suporte na TIM Brasil.</li>
-</ul>
-</div>
-<h2 id="prática-profissional-e-pesquisa">Prática profissional e pesquisa</h2>
-<p>Levo para a pesquisa questões que encontro nas organizações. Na consultoria, uso a literatura científica para rever hipóteses, escolher métodos e interpretar os resultados dos projetos.</p>
-<p><a href="academico.html">Conheça meu perfil acadêmico</a> · <a href="https://www.linkedin.com/in/ricardoaldanapro">LinkedIn</a> · <a href="contato.html">Contato</a></p>
-</div>
+</section>
+<section class="caso"><span class="area">Sutherland · Integração de novos profissionais</span>
+
+<h2>Da aprendizagem à certificação na operação</h2>
+
+<p class="lead">Na Sutherland, a certificação dependia do desempenho em condições reais de trabalho. Após a aprovação nos módulos de formação, cada profissional precisava manter os padrões mínimos de qualidade durante todo o período de avaliação.</p>
+<div class="dado"><strong>98%</strong>
+<p>dos profissionais contratados que iniciaram o treinamento obtiveram a licença para operar <span>(<em>License to Operate</em>, LTO).</span></p></div>
+
+<figure class="etapas"><figcaption>Cada etapa era pré-requisito para a seguinte.</figcaption>
+<ol>
+<li><b>01</b><span>Permanecer no programa</span></li>
+<li><b>02</b><span>Demonstrar conhecimentos</span></li>
+<li><b>03</b><span>Passar em cada módulo</span></li>
+<li><b>04</b><span>Atuar na operação</span></li>
+<li><b>05</b><span>Sustentar a qualidade</span></li>
+<li><b aria-hidden="true">✓</b><span>LTO</span></li></ol></figure>
+
+<p class="empresa">A Sutherland é uma multinacional de consultoria e transformação digital. Em <a href="https://www.sutherlandglobal.com/wp-content/uploads/sites/2/Sutherland-Overview-1.pdf#page=2">2024, a empresa informava mais de 52 mil colaboradores</a> no mundo.</p>
+</section>
+<section class="evidencia"><span class="area">Experiência aplicada</span>
+<h2>Resultados em diferentes organizações</h2>
+<p class="lead">Uma seleção de indicadores de projetos e iniciativas dos quais participei ao longo da minha trajetória profissional.</p>
+<ul class="metrics">
+<li><strong>98%</strong>Engajamento no ciclo de gestão de desempenho.<small>Funcional Health Tech</small></li>
+<li><strong>89%</strong>Favorabilidade na dimensão Cultura e Ambiente da pesquisa interna de colaboradores.<small>Funcional Health Tech</small></li>
+<li><strong>+35%</strong>Aumento do engajamento na Academia de Líderes.<small>GVT</small></li>
+<li><strong>+20 p.p.</strong>Aumento da favorabilidade na pesquisa de clima da área de Desenvolvimento Humano e Organizacional.<small>GVT</small></li>
+<li><strong>−20%</strong>Redução do tempo de formação de novos consultores.<small>TIM Brasil</small></li>
+<li><strong>15 → 60</strong>Ampliação da capacidade de formação de instrutores das áreas de atendimento e suporte.<small>TIM Brasil</small></li></ul>
+</section>
+<section class="historia"><span class="area">Experiência</span>
+<h2>Onde construí minha experiência</h2>
+<p class="lead">Minha trajetória combina consultoria e atuação em estruturas corporativas, em diferentes setores, culturas e contextos de negócio.</p>
+<ul class="timeline">
+<li><b>Building 8</b><span>Consultoria em desenvolvimento e transformação organizacional, diagnóstico e construção de soluções de gestão de pessoas.</span></li>
+<li><b>Funcional Health Tech</b><span>Cultura organizacional, gestão de desempenho, educação corporativa, People Analytics e tecnologias aplicadas à gestão de pessoas.</span></li>
+<li><b>Sutherland</b><span>Implantação de operações, formação técnica, integração de novos profissionais e processos de certificação internacional.</span></li>
+<li><b>GVT</b><span>Educação executiva, desenvolvimento de lideranças, sucessão, gestão de desempenho e clima organizacional.</span></li>
+<li><b>TIM Brasil</b><span>Formação de instrutores e desenvolvimento de equipes comerciais, de atendimento ao cliente e de suporte.</span></li></ul>
+</section>
+<section class="pesquisa"><span class="area">Prática e pesquisa</span>
+<h2>Da experiência à pesquisa. Da pesquisa à prática.</h2>
+<p class="lead">As questões que encontro nas organizações alimentam minha atividade de pesquisa. A produção científica, por sua vez, amplia meu repertório, permite questionar hipóteses e orienta a escolha de métodos e a avaliação dos resultados.</p>
+<p>É nessa relação contínua entre investigar, aplicar e aprender que desenvolvo minha prática profissional.</p><a class="cta" href="/academico.html">Conheça meu perfil acadêmico →</a>
+</section></div>
 ```
