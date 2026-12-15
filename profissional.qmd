@@ -62,12 +62,12 @@ title: "Perfil profissional"
 <section class="recursos">
 <span class="area">Como construo soluções</span>
 <h2>Ferramentas de trabalho</h2>
-<p class="lead">Para mim, cuidar das pessoas também é criar condições para que aprendam umas com as outras no trabalho. Com base em evidências científicas e na experiência das equipes, combino métodos de gestão, ferramentas e tecnologias que se ajustem à rotina e aos objetivos do negócio.</p>
+<p class="lead">Aprender está no DNA das pessoas. Cuidar das pessoas também é criar condições para que aprendam umas com as outras no trabalho e na vida. Com base em evidências científicas e na experiência das equipes, combino métodos de gestão, ferramentas e tecnologias que se ajustem à rotina e aos objetivos do negócio.</p>
 <ul class="grid">
 <li><h3>Estratégia e desenvolvimento organizacional</h3>
-<p>Faço diagnósticos organizacionais, conduzo pesquisas de clima e cultura e apoio a gestão da mudança. Com as equipes, desenho processos e defino responsabilidades para colocar a estratégia em prática.</p></li>
+<p>Elaboro diagnósticos organizacionais, conduzo pesquisas de clima e cultura e apoio a gestão da mudança. Elaboro e aplico programas de avaliação de desempenho, performance e gestão de talentos. Com as equipes, facilito iniciativas de gestão por objetivos em todas suas dimensões.</p></li>
 <li><h3>Liderança, talentos e desempenho</h3>
-<p>Desenvolvo programas de formação de líderes e planos de sucessão. Estruturo ciclos de avaliação e preparo gestores para conversar sobre desempenho, dar feedback e construir planos de desenvolvimento.</p></li>
+<p>Desenvolvo programas de formação de líderes e planos de sucessão. Estruturo ciclos de avaliação e preparo gestores para conversar sobre desempenho, dar feedback e construir planos de desenvolvimento e performance.</p></li>
 <li><h3>Aprendizagem e educação corporativa</h3>
 <p>Estruturo universidades corporativas, trilhas de aprendizagem e programas de integração. Formo multiplicadores e avalio como as pessoas aplicam o que aprenderam no trabalho.</p></li>
 <li><h3>Conhecimento, dados e tecnologia</h3>
@@ -78,12 +78,12 @@ title: "Perfil profissional"
 <section class="caso">
 <span class="area">Case · Sutherland · Integração de novos profissionais</span>
 <h2>Da aprendizagem à certificação na operação</h2>
-<p class="lead">Na Sutherland, multinacional de consultoria e transformação digital, atuei na área de planejamento e análise financeira (FP&amp;A). Um dos meus principais projetos foi formar uma equipe de 50 profissionais para processar pedidos de uma grande empresa global de tecnologia.</p>
+<p class="lead">Na Sutherland, multinacional de consultoria e transformação digital, atuei na área de planejamento e análise financeira (FP&amp;A). Um dos meus principais projetos foi formar uma equipe de aproximadamente 50 profissionais para processar pedidos de uma grande empresa global de tecnologia.</p>
 <div class="desafio">
 <div><h3>O desafio</h3>
-<p>Jovens profissionais de Administração, Contabilidade e áreas afins precisavam dominar os sistemas de <em>Order Processing</em>, lidar com exigências financeiras e tributárias e articular o trabalho entre equipes de diferentes países. A operação seguia padrões globais rigorosos de produtividade e qualidade.</p></div>
+<p>Profissionais de Administração, Contabilidade e áreas afins precisavam dominar os sistemas de <em>Order Processing</em>, lidar com exigências financeiras, tributárias e articular o trabalho entre equipes de diferentes países. A operação seguia padrões globais rigorosos de produtividade e qualidade.</p></div>
 <div><h3>Minha atuação</h3>
-<p>Apoiei a seleção, conduzi a integração e a capacitação inicial e geri a equipe durante a formação e a prática supervisionada (<em>nesting</em>). Acompanhei a transição para a operação, monitorei os resultados e conduzi treinamentos de atualização conforme as necessidades da equipe.</p></div>
+<p>Apoiei a seleção, conduzi a integração, a capacitação inicial e geri a equipe durante a formação e a prática supervisionada (<em>nesting</em>). Acompanhei a transição para a operação, monitorei os resultados e conduzi treinamentos de atualização conforme as necessidades da equipe.</p></div>
 </div>
 <figure class="aprende certifica" aria-label="Etapas obrigatórias para obter a licença para operar">
 <ol>
@@ -94,7 +94,7 @@ title: "Perfil profissional"
 <li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg><small aria-hidden="true">05</small><b>Qualidade</b><span>Manter o padrão exigido durante a avaliação.</span></li>
 
 </ol>
-<figcaption>Quem cumpria as cinco etapas recebia a licença para operar (<em>License to Operate</em>, LTO).</figcaption>
+<figcaption>Uma vez cumpridas as cinco etapas, o profissional recebia a Licença para Operar (<em>License to Operate</em>, LTO).</figcaption>
 </figure>
 <div class="retencao">
 <div><span class="area">Retenção aos 90 dias</span>
@@ -108,7 +108,7 @@ title: "Perfil profissional"
 
 <section class="evidencia">
 <span class="area">Projetos em que atuei</span>
-<h2>Entregas e Resultados</h2>
+<h2>Outras Entregas e Resultados</h2>
 <div class="entregas">
 <div><h3>Funcional Health Tech</h3>
 <div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="M11 13 21 3m-4 4V3l4-2v4l2 1-3 2z"/></svg>Gestão de desempenho</b><strong>98%</strong><p>de engajamento no ciclo de gestão de desempenho.</p></div>
@@ -127,8 +127,8 @@ title: "Perfil profissional"
 
 <section class="historia">
 
-<span class="area">Trajetória profissional</span>
-<h2>Dois olhares sobre o trabalho</h2>
+<span class="area">Aprendizagem e Experiência</span>
+<h2>Trajetória Profissional</h2>
 
 
 <ul class="timeline">
