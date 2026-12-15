@@ -58,6 +58,12 @@ function prepararContatos() {
     }
     painel.append(linha);
   }
+  // Os botões das páginas seguem a mesma ordem, textos, links e ícones do painel.
+  const barra = document.querySelector('main #canais.bar');
+  if (barra) {
+    const botoes = Array.from(painel.querySelectorAll('.linha a'), a => a.cloneNode(true));
+    barra.replaceChildren(...botoes);
+  }
   document.body.append(painel);
   painel.querySelector('button').onclick = () => painel.close();
   painel.addEventListener('keydown', e => {

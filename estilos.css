@@ -144,7 +144,7 @@ main .interna:has(.tm){width:100%;max-width:1120px;margin:0 auto}
 .bar a:focus-visible{outline:3px solid #7f8fb2}
 .cred{font-size:16px;margin-top:20px;padding-top:17px}
 @media(min-width:961px){.brand small{margin-top:1px}}
-@media(max-width:760px){#page>.tm-claro{padding:26px 6% 155px;background-size:125px auto;background-position:center bottom 14px}#page h1{font-size:clamp(30px,7.6vw,41px)}.bar{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bar a{font-size:14px;gap:6px;padding:9px 4px}.intro .topicos a{padding-bottom:22px}.cred{margin-top:4px}}
+@media(max-width:760px){#page>.tm-claro{padding:26px 6% 155px;background-size:125px auto;background-position:center bottom 14px}#page h1{font-size:clamp(30px,7.6vw,41px)}#canais.bar{display:grid;grid-template-columns:max-content max-content;justify-items:start;gap:10px}.intro .topicos a{padding-bottom:22px}.cred{margin-top:4px}}
 @media(max-width:360px){.bar a{font-size:13px;gap:4px}.bar svg{width:16px}.brand small{font-size:11.5px}}
 
 /* Contatos na barra lateral */
@@ -168,17 +168,17 @@ main .interna:has(.tm){width:100%;max-width:1120px;margin:0 auto}
 
 #painel .linha{display:flex;align-items:center;gap:10px;margin:14px 0 0;flex-wrap:nowrap}
 #painel strong{width:110px;text-align:right;margin-right:12px;font:500 15px 'Segoe UI',Arial;color:#41516b}
-#painel a{white-space:nowrap;flex:none}
+:is(#painel, #canais) a{white-space:nowrap;flex:none}
 #painel :focus-visible{outline:2px solid #647ea2;outline-offset:2px}
 #painel h2:focus{outline:none}
 body:has(#painel[open]){overflow:hidden}
 @media(max-width:540px){
 #painel{padding:16px 14px 24px}
 #painel h2{font-size:25px}
-#painel .linha{gap:8px}
+#painel .linha,#canais.bar{gap:8px}
 #painel strong{font-size:13px;width:88px;margin-right:4px}
-#painel a{font-size:13px;gap:5px;padding:8px}
-#painel svg{width:16px;height:16px}}
+:is(#painel, #canais) a{font-size:13px;gap:5px;padding:8px}
+:is(#painel, #canais) svg{width:16px;height:16px}}
 @media(max-width:379px){
 #painel .linha{flex-wrap:wrap}
 #painel strong{width:100%;text-align:left;font-size:14px}}
