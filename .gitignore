@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Quarto
+/docs/
+/_site/
+/.quarto/
+_freeze/
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
