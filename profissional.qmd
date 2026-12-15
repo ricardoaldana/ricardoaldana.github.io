@@ -9,27 +9,54 @@ title: "Perfil profissional"
 <h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
 
 <p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias; mas, ao encontrar um ser humano, seja apenas outro ser humano.</p>
-<p style="text-align:right; font-style:italic; font-size:0.85em;">Inspirado em C. J. Jung</p></div><div class="pf">
+<p style="text-align:right; font-style:italic; font-size:0.85em;">Inspirado em C. G. Jung</p></div><div class="pf">
 <section class="metodo"><span class="area">Como trabalho</span>
 
 <h2>Cada resultado é um ponto de partida para evolução</h2>
 
-<p class="lead">Aprendizagem acontece em vários momentos: quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando promovemos a troca de conhecimentos, a interação, o compartilhamento e a inovação. Quando acompanhamos, avaliamos, estudamos e recomendamos. Nas conversas difíceis e celebrações. Com mão na massa da execução! E com o ciclo virtuoso se iniciando sempre.</p>
+<p class="lead">Aprendizagem não é apenas sala de aula, acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando promovemos a troca de conhecimentos, a interação, o compartilhamento e a inovação. Quando acompanhamos, avaliamos, estudamos e recomendamos. Nas conversas difíceis e celebrações. Com mão na massa da execução! E com o ciclo virtuoso se iniciando sempre.</p>
 
-<figure class="flux" aria-label="Ciclo de melhoria contínua">
+<figure class="aprende" aria-label="Ciclo de aprendizagem no trabalho">
 <ol>
-<li data-num="01"><span>Definir a meta</span><span>Meta</span></li>
-<li data-num="02"><span>Diagnosticar as causas</span><span>Causas</span></li>
-<li data-num="03"><span>Testar soluções</span><span>Teste</span></li>
-<li data-num="04"><span>Medir o resultado</span><span>Medição</span></li>
-<li data-num="05"><span>Ajustar a prática</span><span>Ajuste</span></li></ol>
-<figcaption><span>O que aprendemos orienta o próximo ciclo</span></figcaption></figure>
+<li>
+<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="M11 13 21 3m-4 4V3l4-2v4l2 1-3 2z"/></svg>
+<small aria-hidden="true">01</small>
+<b>Definir a meta</b>
+<span>Comparar o resultado atual com o objetivo do negócio.</span>
+</li>
+<li>
+<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M15 5a3.4 3.4 0 0 1 0 6.5M18 14q4 1 4 6"/></svg>
+<small aria-hidden="true">02</small>
+<b>Ouvir a equipe</b>
+<span>Identificar competências, dificuldades e potencial.</span>
+</li>
+<li>
+<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h13v10H8l-5 4zM19 8h3v13l-5-4h-6"/></svg>
+<small aria-hidden="true">03</small>
+<b>Criar soluções</b>
+<span>Trocar experiências e construir alternativas em conjunto.</span>
+</li>
+<li>
+<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="white"/><path d="m8 13 3 3 5-6"/></svg>
+<small aria-hidden="true">04</small>
+<b>Testar na prática</b>
+<span>Aplicar a solução e acompanhar a execução no trabalho.</span>
+</li>
+<li>
+<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16l5-6 3 3 6-8m-5 0h5v5"/></svg>
+<small aria-hidden="true">05</small>
+<b>Avaliar resultados</b>
+<span>Rever o scorecard da operação e definir ajustes.</span>
+</li>
+</ol>
+<figcaption><span>O que a equipe aprende orienta o próximo ciclo.</span></figcaption>
+</figure>
 </section>
 <section class="recursos"><span class="area">Como construo soluções</span>
 
 <h2>Ferramentas de trabalho</h2>
 
-<p class="lead">Nesse exemplo, posso combinar a revisão do fluxo com a prática supervisionada. Para avaliar o efeito da mudança, comparo a taxa de retrabalho antes e depois da intervenção.</p>
+<p class="lead">Para reduzir o retrabalho, por exemplo, posso combinar a revisão do fluxo com a prática supervisionada. Para avaliar o efeito da mudança, comparo a taxa de retrabalho antes e depois da intervenção.</p>
 
 <ul class="grid">
 
