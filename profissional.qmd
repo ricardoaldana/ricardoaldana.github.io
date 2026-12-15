@@ -12,9 +12,9 @@ title: "Perfil profissional"
 <p style="text-align:right; font-style:italic; font-size:0.85em;">Inspirado em C. J. Jung</p></div><div class="pf">
 <section class="metodo"><span class="area">Como trabalho</span>
 
-<h2>Da meta à rotina da equipe</h2>
+<h2>Cada resultado é um ponto de partida para evolução</h2>
 
-<p class="lead">Se o objetivo do negócio é reduzir custos, um dos indicadores que acompanho é a taxa de retrabalho. Investigo onde os erros se repetem e por quê. Com a equipe, avalio o que precisa mudar no processo, o que as pessoas precisam aprender e onde a tecnologia pode ajudar.</p>
+<p class="lead">Aprendizagem acontece me vários momentos: quando compreendo onde quero chegar e entendo o tamanho do gap. Quando conheço meu time, seu potencia e seu momento de competências. Quando promovo a troca de conhecimento, a interação, o compartilhamento e a inovação. Quando acompanho, avalio, estudo, sugiro e recomendo. Com mão na massa! E com o ciclo virtuoso iniciando sempre.</p>
 
 <figure class="flux" aria-label="Ciclo de melhoria contínua">
 <ol>
