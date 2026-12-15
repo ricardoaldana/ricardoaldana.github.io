@@ -11,9 +11,9 @@ title: "Início"
 <span class="area">Sobre mim e o portal</span>
 <h2>O que faço, o que pesquiso e o que compartilho</h2>
 <div class="topicos"><ul>
-<li><a href="profissional.html"><span class="area">Experiência</span><strong>Desenvolvimento de equipes</strong>Sou consultor especialista em Gente, Cultura e Performance e HR Business Partner. Minha trajetória inclui empresas como Funcional Health Tech, TIM, GVT e Heineken.<span class="par">Sou economista formado pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</span></a></li>
+<li><a href="profissional.html"><span class="area">Experiência</span><strong>Desenvolvimento de equipes</strong>Especialista em Gente, Cultura & Performance e HR Business Partner. Minha trajetória inclui empresas como Funcional Health Tech, TIM, GVT e Heineken.<span class="par">Sou economista formado pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</span></a></li>
 <li><a href="academico.html"><span class="area">Pesquisa</span><strong>Conhecimento em rede</strong>No Lab ENGIN/UFSC, pesquiso o uso da inteligência artificial na gestão de pessoas e o papel das universidades corporativas na aprendizagem organizacional.<span class="par">Levo para a pesquisa aplicada questões que encontro nas empresas e uso os achados para repensar a prática profissional.</span></a></li>
-<li><a href="site.html"><span class="area">Sobre o site</span><strong>Aprender e compartilhar</strong>Sou um eterno aprendiz. Criei este espaço para compartilhar o que descubro na pesquisa e no trabalho com pessoas e equipes.<span class="par">Aos poucos, reúno aqui artigos, ensaios, reflexões, treinamentos e materiais práticos para quem atua em desenvolvimento humano e organizacional.</span></a></li>
+<li><a href="site.html"><span class="area">Sobre o site</span><strong>Aprender e compartilhar</strong>Sempre aprendendo, criei este espaço para compartilhar o que descubro na pesquisa e no trabalho com pessoas e equipes.<span class="par">Aos poucos, reúno aqui artigos, ensaios, reflexões, treinamentos e materiais práticos para quem atua em desenvolvimento humano e organizacional.</span></a></li>
 </ul></div>
 </div>
 ```
