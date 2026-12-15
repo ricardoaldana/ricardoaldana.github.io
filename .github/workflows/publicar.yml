@@ -1,0 +1,64 @@
+name: Publicar Portal
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Gerar site com Quarto
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter arquivos do repositório
+        uses: actions/checkout@v6
+
+      - name: Instalar Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Gerar páginas HTML
+        run: |
+          rm -rf docs
+          quarto render
+
+      - name: Verificar páginas geradas
+        run: |
+          test -s docs/index.html
+          test -s docs/profissional.html
+          test -s docs/academico.html
+          test -s docs/site.html
+          test -s docs/contato.html
+          test -s docs/estilos.css
+          test -s docs/menu.js
+          test -s docs/ativos/RA.svg
+
+      - name: Preparar arquivos para publicação
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+  deploy:
+    name: Publicar no GitHub Pages
+    if: false
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publicar site
+        id: deployment
+        uses: actions/deploy-pages@v4
