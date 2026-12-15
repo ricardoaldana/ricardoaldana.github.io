@@ -20,9 +20,8 @@ document.addEventListener("keydown", e => {
 });
 
 
-const atual = location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('nav a').forEach(a => {
- if(a.getAttribute('href')===atual) a.setAttribute('aria-current','page');
+ if(a.pathname === location.pathname || (location.pathname === '/' && a.pathname === '/index.html')) a.setAttribute('aria-current','page');
 });
 abrirSobre(true);
 
@@ -75,7 +74,7 @@ function prepararContatos() {
     if (e.clientX < b.left || e.clientX > b.right ||
         e.clientY < b.top || e.clientY > b.bottom) painel.close();
   });
-  document.querySelectorAll('a[href="contato.html"], a.cta[href="#canais"]').forEach(link => {
+  document.querySelectorAll('a[href="contato.html"], a[href="/contato.html"], a.cta[href="#canais"]').forEach(link => {
     link.setAttribute('aria-haspopup', 'dialog');
     link.setAttribute('aria-controls', painel.id);
     link.addEventListener('click', e => {

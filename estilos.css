@@ -28,7 +28,7 @@ main>.tm p{max-width:68ch;text-wrap:pretty}
 .cred{margin-top:22px;padding:20px 0 2px;border-top:1px solid #bdc9dc;font-size:15px;color:#405777}
 .miolo a.contato{display:inline-block;font-size:16px;background:#27344a;color:white;text-decoration:none;padding:11px 19px;border-radius:4px}
 .miolo a.contato:hover{background:#435977}
-footer{margin:auto 5% 0;border-top:1px solid #bdc9dc;padding:20px 0;font-size:14px}
+
 .miolo>.tm{margin:20px 0}
 @media(max-width:960px){
 main{margin:0;min-height:calc(100svh - 85px)}aside{position:static;width:100%;padding:13px 4.5%;display:grid;grid-template-columns:1fr auto;align-items:center}
@@ -55,7 +55,7 @@ aside .brand{display:grid;grid-template-columns:58px 1fr;gap:0 10px;align-items:
 .mais a{color:#374d70;text-decoration:underline;text-underline-offset:4px;line-height:2}
 .mais a:hover{color:#27344a}
 
-footer{display:flex;justify-content:flex-end;gap:18px}footer a{text-decoration:underline;text-underline-offset:4px}
+
 .miolo{line-height:1.65;font-size:17px;overflow-wrap:anywhere}
 .miolo>h2:not(:first-child){margin-top:38px}
 .miolo a:hover{color:#526789}
@@ -182,3 +182,10 @@ body:has(#painel[open]){overflow:hidden}
 @media(max-width:379px){
 #painel .linha{flex-wrap:wrap}
 #painel strong{width:100%;text-align:left;font-size:14px}}
+
+/* Rodapé comum do portal */
+.rodape{margin:auto 5% 0;padding:4px 0 32px}
+.rodape>h2.area{display:flex;align-items:center;gap:16px;margin:0 0 15px}
+.rodape>h2::after{content:"";flex:1;height:1px;background:#bdc9dc}
+.rodape .bar{margin:0}
+@media(max-width:760px){.rodape{padding:0 0 24px}.rodape>h2.area{margin-bottom:12px}}
