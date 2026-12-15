@@ -5,7 +5,7 @@ title: "Sobre o site"
 ```{=html}
 <div class="tm tm-claro">
 <p><span class="tm-tag">Sobre · Portal</span></p>
-<h1 id="aprendizagem-estratégia-e-resultados">Aprendizagem, estratégia e resultados</h1>
+<h1 id="aprendizagem-estratégia-e-resultados">Aprendizagem, Estratégia e Resultados</h1>
 <p>Este portal reúne minha experiência em desenvolvimento humano e organizacional e as questões que investigo como pesquisador.</p>
 </div>
 <div class="miolo">
