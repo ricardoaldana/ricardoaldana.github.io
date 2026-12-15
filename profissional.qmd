@@ -14,7 +14,7 @@ title: "Perfil profissional"
 
 <h2>Cada resultado é um ponto de partida para evolução</h2>
 
-<p class="lead">Aprendizagem acontece me vários momentos: quando compreendo onde quero chegar e entendo o tamanho do gap. Quando conheço meu time, seu potencia e seu momento de competências. Quando promovo a troca de conhecimento, a interação, o compartilhamento e a inovação. Quando acompanho, avalio, estudo, sugiro e recomendo. Com mão na massa! E com o ciclo virtuoso iniciando sempre.</p>
+<p class="lead">Aprendizagem acontece em vários momentos: quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando promovemos a troca de conhecimentos, a interação, o compartilhamento e a inovação. Quando acompanhamos, avaliamos, estudamos e recomendamos. Nas conversas difíceis e celebrações. Com mão na massa da execução! E com o ciclo virtuoso se iniciando sempre.</p>
 
 <figure class="flux" aria-label="Ciclo de melhoria contínua">
 <ol>
