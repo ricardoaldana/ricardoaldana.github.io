@@ -26,6 +26,11 @@ jobs:
 
       - name: Instalar Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        
+      - name: Versionar CSS e JavaScript
+        run: |
+          versao=$(git rev-parse --short=12 HEAD)
+          sed -i -E "s|estilos[.]css([?]v=[[:alnum:]]+)?|estilos.css?v=$versao|g; s|menu[.]js([?]v=[[:alnum:]]+)?|menu.js?v=$versao|g" estrutura.html
 
       - name: Gerar páginas HTML
         run: |
