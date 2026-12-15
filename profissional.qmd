@@ -8,13 +8,26 @@ title: "Perfil profissional"
 
 <h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
 
-<p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias; mas, ao encontrar um ser humano, seja apenas outro ser humano.</p>
-<p style="text-align:right; font-style:italic; font-size:0.85em;">Inspirado em C. G. Jung</p></div><div class="pf">
-<section class="metodo"><span class="area">Como trabalho</span>
+<p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias. Mas, ao encontrar um ser humano, seja apenas outro ser humano.</p>
 
-<h2>Cada resultado é um ponto de partida para evolução</h2>
+<p style="text-align:right; font-style:italic; font-size:0.85em;">Livre inspiração em C. G. Jung.</p>
+</div>
 
-<p class="lead">Aprendizagem não é apenas sala de aula, acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando promovemos a troca de conhecimentos, a interação, o compartilhamento e a inovação. Quando acompanhamos, avaliamos, estudamos e recomendamos. Nas conversas difíceis e celebrações. Com mão na massa da execução! E com o ciclo virtuoso se iniciando sempre.</p>
+<div class="pf">
+<section class="metodo">
+<span class="area">Como trabalho</span>
+
+<h2>Cada resultado é o ponto de partida para o próximo.</h2>
+
+<p class="lead">Aprendizagem não é apenas sala de aula.</p>
+
+<p class="lead" style="margin-top:12px;">Acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências.</p>
+
+<p class="lead" style="margin-top:12px;">Quando compartilhamos conhecimentos, questionamos, experimentamos e inovamos. Quando acompanhamos, avaliamos e revemos nossas decisões.</p>
+
+<p class="lead" style="margin-top:12px;">Nas conversas difíceis e nas celebrações. Com a mão na massa!</p>
+
+<p class="lead" style="margin-top:12px;">E quando recomeçamos.</p>
 
 <figure class="aprende" aria-label="Ciclo de aprendizagem no trabalho">
 <ol>
