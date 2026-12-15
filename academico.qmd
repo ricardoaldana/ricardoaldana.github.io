@@ -1,0 +1,28 @@
+---
+title: "Perfil acadêmico"
+---
+
+```{=html}
+<div class="tm tm-claro">
+<p><span class="tm-tag">Sobre · Perfil acadêmico</span></p>
+<h1 id="pesquisa-em-gestão-de-pessoas-e-educação-corporativa">Pesquisa em gestão de pessoas e educação corporativa</h1>
+<p>Sou mestrando em Administração na Universidade Federal de Santa Catarina (UFSC) e pesquisador colaborador do Lab ENGIN.</p>
+</div>
+<div class="miolo">
+<h2 id="questões-de-pesquisa">Questões de pesquisa</h2>
+<p>Como o conhecimento produzido em uma equipe passa a orientar decisões em outras áreas? Estudo essa questão no contexto das universidades corporativas e da gestão do conhecimento. Também investigo o uso de inteligência artificial na gestão de pessoas.</p>
+<h2 id="formação">Formação</h2>
+<p>Sou graduado em Ciências Econômicas pela Universidade do Estado do Rio de Janeiro (UERJ), com especializações em Psicologia Organizacional e Pedagogia Empresarial.</p>
+<h2 id="publicações-selecionadas">Publicações selecionadas</h2>
+<h3 id="práticas-de-gestão-do-conhecimento-em-universidades-corporativas-em-rede">Práticas de gestão do conhecimento em universidades corporativas em rede</h3>
+<p>Santos et al.&nbsp;· Revista DCS, 2026</p>
+<p>O estudo examina como as universidades corporativas compartilham, armazenam e aplicam conhecimento. A análise aponta dificuldades para integrar práticas de capacitação ao uso estratégico do que as pessoas aprendem.</p>
+<p><a href="https://doi.org/10.54899/dcs.v23i88.4951">Ler o artigo na Revista DCS</a></p>
+<h3 id="governança-multinível-e-política-de-coesão">Governança multinível e política de coesão</h3>
+<p>Couto et al.&nbsp;· Veredas do Direito, 2026</p>
+<p>A revisão reúne 11 estudos sobre a coordenação entre níveis de governo e as condições que favorecem ou limitam o planejamento territorial.</p>
+<p><a href="https://doi.org/10.18623/rvd.v23.5641">Ler a revisão em Veredas do Direito</a></p>
+<h2 id="perfis-e-acervo">Perfis e acervo</h2>
+<p><a href="https://lattes.cnpq.br/6762685337556328">Currículo Lattes</a> · <a href="https://orcid.org/0009-0006-5623-8183">ORCID</a> · <a href="https://sites.google.com/view/ricardoaldana/publicacoes">Acervo de publicações no Google Sites</a></p>
+</div>
+```

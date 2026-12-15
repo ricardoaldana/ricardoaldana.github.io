@@ -1,0 +1,13 @@
+project:
+  type: default
+  output-dir: docs
+  resources: [ativos, estilos.css, menu.js]
+lang: pt-BR
+format:
+  html:
+    theme: none
+    template: estrutura.html
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    title-block-style: none

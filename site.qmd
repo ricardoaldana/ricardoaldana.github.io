@@ -1,0 +1,25 @@
+---
+title: "Sobre o site"
+---
+
+```{=html}
+<div class="tm tm-claro">
+<p><span class="tm-tag">Sobre · Portal</span></p>
+<h1 id="aprendizagem-estratégia-e-resultados">Aprendizagem, estratégia e resultados</h1>
+<p>Este portal reúne minha experiência em desenvolvimento humano e organizacional e as questões que investigo como pesquisador.</p>
+</div>
+<div class="miolo">
+<h2 id="o-significado-do-símbolo">O significado do símbolo</h2>
+<div class="tm tm-diagrama">
+<p><img src="ativos/movimentos.svg" class="img-fluid" alt="Aprendizagem, estratégia e resultados convergem e formam um ciclo de retroalimentação."></p>
+<p><strong>Três movimentos</strong></p>
+<p>A aprendizagem amplia as escolhas estratégicas. Os resultados dessas escolhas ajudam a decidir o que aprender e quais prioridades rever.</p>
+</div>
+<p>As pessoas modificam as organizações quando criam, compartilham e aplicam conhecimento. As organizações influenciam o que as pessoas conseguem aprender por meio das metas, das condições de trabalho e da autonomia que oferecem.</p>
+<h2 id="como-explorar-o-portal">Como explorar o portal</h2>
+<p>No <a href="profissional.html">perfil profissional</a>, apresento experiências e indicadores de projetos em que atuei. No <a href="academico.html">perfil acadêmico</a>, reúno questões de pesquisa e publicações com links para os trabalhos originais.</p>
+<p>O <a href="https://sites.google.com/view/ricardoaldana/">acervo no Google Sites</a> continua disponível para consulta.</p>
+<h2 id="fontes-e-uso-dos-materiais">Fontes e uso dos materiais</h2>
+<p>Os resultados profissionais descrevem experiências específicas. Para consultar métodos, autoria e limites dos estudos, acesse os textos originais indicados em cada referência. Para sugerir uma correção ou solicitar material, <a href="contato.html">entre em contato</a>.</p>
+</div>
+```
