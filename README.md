@@ -1,22 +1,22 @@
 # Portal Ricardo Aldana
 
-[Visitar o portal](https://ricardoaldanainfo.github.io/) · [Acompanhar a publicação](https://github.com/ricardoaldanainfo/ricardoaldanainfo.github.io/actions/workflows/publicar.yml)
+[Visitar o portal](https://ricardoaldana.github.io/) · [Acompanhar a publicação](https://github.com/ricardoaldana/ricardoaldana.github.io/actions/workflows/publicar.yml)
 
 ## Como atualizar uma página pelo navegador
 
 1. Na tabela abaixo, abra o arquivo da página e clique no lápis **Edit this file**.
 2. Altere o texto entre as marcações HTML. Preserve as marcações, os atributos e os delimitadores do bloco de código.
 3. Revise as alterações. Clique em **Commit changes…**, descreva a mudança e confirme na branch `main`. **Esse commit inicia a publicação automática.**
-4. Abra [Publicar Portal](https://github.com/ricardoaldanainfo/ricardoaldanainfo.github.io/actions/workflows/publicar.yml) e localize a execução correspondente ao seu commit.
+4. Abra [Publicar Portal](https://github.com/ricardoaldana/ricardoaldana.github.io/actions/workflows/publicar.yml) e localize a execução correspondente ao seu commit.
 5. Aguarde o sucesso de **Gerar site com Quarto** e **Publicar no GitHub Pages**. Abra a página publicada e confira o resultado. No Windows, use **Ctrl + F5** se ainda aparecer a versão anterior.
 
 | Página publicada | Arquivo para editar |
 |---|---|
-| [Início](https://ricardoaldanainfo.github.io/) | [index.qmd](index.qmd) |
-| [Perfil profissional](https://ricardoaldanainfo.github.io/profissional.html) | [profissional.qmd](profissional.qmd) |
-| [Perfil acadêmico](https://ricardoaldanainfo.github.io/academico.html) | [academico.qmd](academico.qmd) |
-| [Sobre o site](https://ricardoaldanainfo.github.io/site.html) | [site.qmd](site.qmd) |
-| [Contato](https://ricardoaldanainfo.github.io/contato.html) | [contato.qmd](contato.qmd) |
+| [Início](https://ricardoaldana.github.io/) | [index.qmd](index.qmd) |
+| [Perfil profissional](https://ricardoaldana.github.io/profissional.html) | [profissional.qmd](profissional.qmd) |
+| [Perfil acadêmico](https://ricardoaldana.github.io/academico.html) | [academico.qmd](academico.qmd) |
+| [Sobre o site](https://ricardoaldana.github.io/site.html) | [site.qmd](site.qmd) |
+| [Contato](https://ricardoaldana.github.io/contato.html) | [contato.qmd](contato.qmd) |
 
 **Exemplo de edição do banner.** Em [index.qmd](index.qmd), altere apenas o texto entre `<h1>` e `</h1>`. O campo `title` no início do arquivo define o título da aba do navegador.
 
