@@ -8,7 +8,8 @@ title: "Perfil profissional"
 
 <h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
 
-<p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias; mas, ao encontrar um ser humano, seja apenas outro ser humano.</p></div><div class="pf">
+<p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias; mas, ao encontrar um ser humano, seja apenas outro ser humano.</p>
+<p style="text-align:right; font-style:italic; font-size:0.85em;">Inspirado em C. J. Jung</p></div><div class="pf">
 <section class="metodo"><span class="area">Como trabalho</span>
 
 <h2>Da meta à rotina da equipe</h2>
