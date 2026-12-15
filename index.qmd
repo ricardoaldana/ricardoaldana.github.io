@@ -6,7 +6,7 @@ title: "Início"
 <div class="tm tm-claro"><p><span class="tm-tag">Gente, cultura e performance</span></p>
 <h1>Aprendizagem, Estratégia e Resultados</h1>
 <p>Atuo com cultura, liderança e educação corporativa. Investigo como pessoas e organizações aprendem, transformam suas estratégias e alcançam melhores resultados.</p>
-<p><a href="#canais" class="cta">Entrar em contato</a></p></div>
+<p><a href="/contato.html" class="cta">Entrar em contato</a></p></div>
 <div class="miolo intro">
 <span class="area">Sobre mim e o portal</span>
 <h2>O que faço, o que pesquiso e o que compartilho</h2>

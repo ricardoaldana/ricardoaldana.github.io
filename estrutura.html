@@ -27,10 +27,29 @@
 <main id="conteudo" tabindex="-1"><div id="page">
 $body$
 </div>
-<footer class="rodape" aria-labelledby="titulo-contatos">
-  <h2 class="area" id="titulo-contatos">Contatos</h2>
-  <div class="bar" id="canais" role="group" aria-labelledby="titulo-contatos">
-    <a href="/contato.html">Ver canais de contato</a>
+<footer class="assinatura" aria-label="Informações do portal">
+  <div class="primeira">
+    <b>© <span id="ano-portal">2026</span> Ricardo Aldana</b>
+    <div class="atalhos">
+      <a href="/site.html#fontes-e-uso-dos-materiais" data-nota="uso">Direitos e licenças</a>
+      <a href="/site.html#fontes-e-uso-dos-materiais" data-nota="citar">Como citar</a>
+      <a href="/site.html">Sobre o portal</a>
+    </div>
+    <a class="up" href="#conteudo">Voltar ao topo <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 18V2M3 9l7-7 7 7"/></svg></a>
   </div>
+  <div class="feito">Produzido com <a href="https://quarto.org/">Quarto</a> e <a href="https://pages.github.com/">GitHub Pages</a>.</div>
 </footer>
+<dialog class="nota" id="uso" aria-labelledby="titulo-uso">
+  <form method="dialog"><button aria-label="Fechar">×</button></form>
+  <h2 id="titulo-uso">Direitos e licenças</h2>
+  <p>Consulte a autoria e as condições de uso indicadas em cada material. Para obras de terceiros, veja a publicação original.</p>
+  <p>Se quiser reutilizar um conteúdo meu e tiver dúvidas sobre as condições, <a href="/contato.html">entre em contato</a>.</p>
+</dialog>
+<dialog class="nota" id="citar" aria-labelledby="titulo-citar">
+  <form method="dialog"><button aria-label="Fechar">×</button></form>
+  <h2 id="titulo-citar">Como citar</h2>
+  <p>Referência sugerida para esta página</p>
+  <p id="referencia"></p>
+  <p>Para citar um trabalho mencionado aqui, use os dados da publicação original.</p>
+</dialog>
 </main><script src="/menu.js"></script></body></html>

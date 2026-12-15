@@ -57,12 +57,6 @@ function prepararContatos() {
     }
     painel.append(linha);
   }
-  // Os botões das páginas seguem a mesma ordem, textos, links e ícones do painel.
-  const barra = document.querySelector('main #canais.bar');
-  if (barra) {
-    const botoes = Array.from(painel.querySelectorAll('.linha a'), a => a.cloneNode(true));
-    barra.replaceChildren(...botoes);
-  }
   document.body.append(painel);
   painel.querySelector('button').onclick = () => painel.close();
   painel.addEventListener('keydown', e => {
@@ -80,8 +74,37 @@ function prepararContatos() {
     link.addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
+      link.closest('dialog')?.close();
       painel.showModal();
     });
   });
 }
 prepararContatos();
+
+// Créditos e informações editoriais
+document.getElementById('ano-portal').textContent = new Date().getFullYear();
+document.querySelectorAll('.assinatura [data-nota]').forEach(link => {
+  const janela = document.getElementById(link.dataset.nota);
+  if (!janela?.showModal) return;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (janela.id === 'citar') {
+      const titulo = document.querySelector('#page h1')?.textContent.trim() || document.title;
+      const url = new URL(location.pathname, location.origin);
+      const data = new Date().toLocaleDateString('pt-BR');
+      document.getElementById('referencia').textContent =
+        `ALDANA, Ricardo. ${titulo}. Disponível em ${url.href}. Acesso em ${data}.`;
+    }
+    janela.showModal();
+  });
+  janela.addEventListener('keydown', e => {
+    if (e.key === 'Escape') e.stopPropagation();
+  });
+  janela.addEventListener('click', e => {
+    if (e.target !== janela) return;
+    const b = janela.getBoundingClientRect();
+    if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) janela.close();
+  });
+});

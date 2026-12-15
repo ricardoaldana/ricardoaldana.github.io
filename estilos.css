@@ -183,9 +183,28 @@ body:has(#painel[open]){overflow:hidden}
 #painel .linha{flex-wrap:wrap}
 #painel strong{width:100%;text-align:left;font-size:14px}}
 
-/* Rodapé comum do portal */
-.rodape{margin:auto 5% 0;padding:4px 0 32px}
-.rodape>h2.area{display:flex;align-items:center;gap:16px;margin:0 0 15px}
-.rodape>h2::after{content:"";flex:1;height:1px;background:#bdc9dc}
-.rodape .bar{margin:0}
-@media(max-width:760px){.rodape{padding:0 0 24px}.rodape>h2.area{margin-bottom:12px}}
+
+/* Assinatura comum do portal */
+.assinatura{margin-top:auto;border-top:1px solid #bdc9dc;background:#edf0f5;padding:24px 5%;color:#324762;font:14px/1.55 'Segoe UI',Arial,sans-serif}
+.assinatura a:hover,.assinatura a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.assinatura :is(.primeira,.atalhos,.up){display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.assinatura .primeira{gap:14px 28px}
+.assinatura b{color:#27344a}
+.assinatura .atalhos{gap:8px 14px}
+.assinatura .atalhos>*+*:before{content:"·";margin-right:14px;color:#647899}
+.assinatura .up{margin-left:auto;white-space:nowrap}
+.assinatura .feito{margin-top:8px;color:#4b5e77;font-size:13px}
+.assinatura .feito a{color:#344d70;font-weight:600}
+dialog.nota{width:min(450px,92vw);max-height:90dvh;padding:26px;border:0;border-radius:10px;color:#27344a;background:#f5f7fb;overflow-wrap:anywhere}
+.nota form{float:right}.nota button{font-size:23px;cursor:pointer;padding:0 7px}
+.nota h2{font:26px Georgia;margin:0}.nota::backdrop{background:#15284266}
+.nota a{text-decoration:underline}.nota p:last-child{margin-bottom:0}
+#referencia{border-left:2px solid #7f8fb2;padding-left:14px;user-select:all}
+@media(max-width:790px){
+.assinatura{font-size:13px}
+.assinatura .primeira{display:grid;grid-template-columns:1fr auto;gap:12px}
+.assinatura .atalhos{grid-area:2/1/3/3;gap:8px 12px}
+.assinatura .atalhos>*+*:before{display:none}
+.assinatura .atalhos>*{text-decoration:underline;text-underline-offset:4px;padding:4px 0}
+}
+@media(max-width:370px){.assinatura .primeira{display:flex}.assinatura .up{margin-left:0}.assinatura .atalhos{gap:7px 12px}}
