@@ -19,7 +19,7 @@ title: "Perfil profissional"
 
 <h2>Cada resultado é o ponto de partida para o próximo.</h2>
 
-<p class="lead">Aprendizagem não é apenas sala de aula. Acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando compartilhamos conhecimentos, questionamos, experimentamos e inovamos. Quando acompanhamos, avaliamos e revemos nossas decisões. Nas conversas difíceis e nas celebrações. Com a mão na massa! E quando recomeçamos.</p>
+<p class="lead">Aprendizagem não é apenas sala de aula. Acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando compartilhamos conhecimentos, questionamos, experimentamos e inovamos. Quando acompanhamos, avaliamos e revemos nossas decisões. Nas conversas difíceis e nas celebrações. Com a mão na massa. Aprendizagem é o motor para reiniciar em um novo patamar!</p>
 
 <figure class="aprende" aria-label="Ciclo de aprendizagem no trabalho">
 <ol>
