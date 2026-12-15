@@ -25,9 +25,58 @@ document.querySelectorAll('nav a').forEach(a => {
  if(a.getAttribute('href')===atual) a.setAttribute('aria-current','page');
 });
 abrirSobre(true);
-document.querySelector('.cta')?.addEventListener('click', e=>{
- e.preventDefault();
- const bar=document.getElementById('canais');
- bar.scrollIntoView({block:'center'});
- bar.querySelector('a').focus({preventScroll:true});
-});
+
+// Reutiliza os links e ícones de estrutura.html na janela de contato.
+function prepararContatos() {
+  if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
+  const grupos = [
+    ['Contato', 'WhatsApp', 'E-mail'],
+    ['Acadêmico', 'ORCID', 'Currículo Lattes'],
+    ['Redes sociais', 'LinkedIn', 'Instagram']
+  ];
+  const painel = document.createElement('dialog');
+  painel.id = 'painel';
+  painel.setAttribute('aria-labelledby', 'ptitulo');
+  painel.innerHTML = `<header>
+    <h2 id="ptitulo" tabindex="-1" autofocus>Contato e perfis</h2>
+    <button aria-label="Fechar" type="button">×</button>
+  </header>`;
+  for (const [titulo, ...canais] of grupos) {
+    const linha = document.createElement('div');
+    linha.className = 'linha bar';
+    linha.setAttribute('role', 'group');
+    linha.setAttribute('aria-label', titulo);
+    const rotulo = document.createElement('strong');
+    rotulo.textContent = titulo;
+    linha.append(rotulo);
+    for (const canal of canais) {
+      const origem = document.querySelector(`aside .refs a[aria-label="${canal}"]`);
+      if (!origem) return;
+      const botao = origem.cloneNode(true);
+      botao.append(canal === 'Currículo Lattes' ? 'Lattes' : canal);
+      linha.append(botao);
+    }
+    painel.append(linha);
+  }
+  document.body.append(painel);
+  painel.querySelector('button').onclick = () => painel.close();
+  painel.addEventListener('keydown', e => {
+    if (e.key === 'Escape') e.stopPropagation();
+  });
+  painel.addEventListener('click', e => {
+    if (e.target !== painel) return;
+    const b = painel.getBoundingClientRect();
+    if (e.clientX < b.left || e.clientX > b.right ||
+        e.clientY < b.top || e.clientY > b.bottom) painel.close();
+  });
+  document.querySelectorAll('a[href="contato.html"], a.cta[href="#canais"]').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.setAttribute('aria-controls', painel.id);
+    link.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      painel.showModal();
+    });
+  });
+}
+prepararContatos();

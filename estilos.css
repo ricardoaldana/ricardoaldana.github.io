@@ -156,3 +156,29 @@ main .interna:has(.tm){width:100%;max-width:1120px;margin:0 auto}
 .refs a:nth-child(-n+2)::after{left:0}
 .refs a:nth-last-child(-n+2)::after{right:0}
 @media(max-width:960px){.refs a{width:44px;height:44px}.refs{max-width:340px;width:100%;justify-self:center}}
+
+/* Painel de contato */
+#painel{box-sizing:border-box;margin:auto;border:none;border-radius:12px;background:#f5f7fb;color:#27344a;padding:24px 32px 30px;width:min(526px,94vw);max-width:94vw;max-height:92dvh;box-shadow:0 16px 56px #101a2e38;font:16px "Segoe UI",Arial,sans-serif}
+#painel::backdrop{background:rgba(16,28,48,.46)}
+#painel header,#painel .linha{display:grid;align-items:center;gap:12px}
+#painel header{grid-template-columns:1fr auto;padding-bottom:15px;border-bottom:1px solid #d3dbe6;margin-bottom:20px}
+#painel h2{margin:0;font:normal 30px Georgia,serif;letter-spacing:-.6px}
+#painel button{display:grid;place-items:center;background:none;color:#27344a;font:28px/1 Arial;width:40px;height:40px;border:0;cursor:pointer;border-radius:50%;margin-right:-7px;padding:0}
+#painel button:hover{background:#edf1f6}
+
+#painel .linha{display:flex;align-items:center;gap:10px;margin:14px 0 0;flex-wrap:nowrap}
+#painel strong{width:110px;text-align:right;margin-right:12px;font:500 15px 'Segoe UI',Arial;color:#41516b}
+#painel a{white-space:nowrap;flex:none}
+#painel :focus-visible{outline:2px solid #647ea2;outline-offset:2px}
+#painel h2:focus{outline:none}
+body:has(#painel[open]){overflow:hidden}
+@media(max-width:540px){
+#painel{padding:16px 14px 24px}
+#painel h2{font-size:25px}
+#painel .linha{gap:8px}
+#painel strong{font-size:13px;width:88px;margin-right:4px}
+#painel a{font-size:13px;gap:5px;padding:8px}
+#painel svg{width:16px;height:16px}}
+@media(max-width:379px){
+#painel .linha{flex-wrap:wrap}
+#painel strong{width:100%;text-align:left;font-size:14px}}
