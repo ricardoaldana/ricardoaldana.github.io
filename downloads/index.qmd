@@ -1,0 +1,11 @@
+---
+title: Downloads
+---
+
+```{=html}
+<div class="tm tm-claro"><p><span class="tm-tag">Downloads</span></p><h1>Parceria em Consultoria e Serviços Estratégicos</h1></div>
+<style>.pdfs section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.5rem 0;border-bottom:1px solid #ccd6de}.pdfs h2{margin:0 0 .3rem;font-size:1.25rem}.pdfs a{display:inline-block;color:#254562}.pdfs a.baixar{padding:.65rem 1rem;background:#254562;color:white;border-radius:.35rem;margin-right:1rem;text-decoration:none}</style>
+<div class="pf pdfs"><section><div><h2>Apresentação completa</h2>14 páginas · 12,3 MB</div><div><a class="baixar" download href="/ativos/pdf/RicardoAldana_Parceria_Full_pt-BR.pdf">Baixar PDF</a> <a href="/ativos/pdf/RicardoAldana_Parceria_Full_pt-BR.pdf">Visualizar</a></div></section>
+<section><div><h2>Versão para celular</h2>6 páginas · 328 KB</div><div><a class="baixar" download href="/ativos/pdf/RicardoAldana_Parceria_Mobile_pt-BR.pdf">Baixar PDF</a> <a href="/ativos/pdf/RicardoAldana_Parceria_Mobile_pt-BR.pdf">Visualizar</a></div></section>
+<section><div><h2>Consultoria</h2>11 páginas · 12,2 MB</div><div><a class="baixar" download href="/ativos/pdf/RicardoAldana_Parceria_Consult_pt-BR.pdf">Baixar PDF</a> <a href="/ativos/pdf/RicardoAldana_Parceria_Consult_pt-BR.pdf">Visualizar</a></div></section></div>
+```
