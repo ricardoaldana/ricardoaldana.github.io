@@ -1,25 +1,51 @@
 ---
-title: "Sobre o site"
+title: "Ideias e princípios"
 ---
 
 ```{=html}
 <div class="tm tm-claro">
-<p><span class="tm-tag">Sobre · Portal</span></p>
-<h1 id="aprendizagem-estratégia-e-resultados">Aprendizagem, Estratégia e Resultados</h1>
-<p>Este portal reúne minha experiência em desenvolvimento humano e organizacional e as questões que investigo como pesquisador.</p>
+<p><span class="tm-tag">Sobre · Ideias e princípios</span></p>
+<h1>Manifesto da Aprendizagem</h1>
+<p>Somos animais. Animais que precisam! Mas também doam…<br>Animais que lutam! Mas também amam.</p>
 </div>
-<div class="miolo">
-<h2 id="o-significado-do-símbolo">O significado do símbolo</h2>
-<div class="tm tm-diagrama">
-<p><img src="ativos/movimentos.svg" class="img-fluid" alt="Aprendizagem, estratégia e resultados convergem e formam um ciclo de retroalimentação."></p>
-<p><strong>Três movimentos</strong></p>
-<p>A aprendizagem amplia as escolhas estratégicas. Os resultados dessas escolhas ajudam a decidir o que aprender e quais prioridades rever.</p>
+
+<div class="pf ideias">
+<section class="manifesto" aria-label="Manifesto da Aprendizagem">
+<div>
+<p>Somos animais que se tornaram humanos. E, como humanos, vamos além de nós mesmos e dos nossos grupos. Capazes de sentir e de pensar. E imaginar. Podemos ser altruístas, criativos, comunicativos e amorosos. Tudo isso ao mesmo tempo, numa combinação que em nós ganha outra dimensão. E usamos isso para aprender, todo dia, toda hora.</p>
+<p>Nosso destino é a transformação! Vivemos em um mundo hostil, imprevisível e mutável, mas temos uma capacidade extraordinária de nos adaptar e superar a adversidade. Isso é aprender, todo dia, toda hora.</p>
+<p>E nós criamos organizações complexas. Tão belas e impressionantes que ousamos nos separar. Nos chamamos de civilização, e o que foi nosso berço chamamos de natureza.</p>
+<p>Olhamos para o futuro, compartilhamos objetivos e sonhos. Conectamos pessoas, damos forma às coisas, juntamos tempo e paixão. Assim fazemos grandes obras acontecerem. Às vezes igual, às vezes diferente. Às vezes melhor, mais complexo. Às vezes pior e destrutivo. Mas sempre em direção ao futuro, o nosso futuro.</p>
+<p class="verso">Aprender nasceu da necessidade de sobrevivência. Mas se transformou na fonte da <em>supervivência</em>.</p>
+<p>Ir além da adaptação, do suficiente, do básico. Superar limites e criar nosso caminho para avançar.</p>
+<p>A aprendizagem nos trouxe até aqui. Constrói o nosso presente e nos levará para o futuro!</p>
+<p>Por isso somos mais que animais. Somos humanos, demasiadamente humanos!</p>
 </div>
-<p>As pessoas modificam as organizações quando criam, compartilham e aplicam conhecimento. As organizações influenciam o que as pessoas conseguem aprender por meio das metas, das condições de trabalho e da autonomia que oferecem.</p>
-<h2 id="como-explorar-o-portal">Como explorar o portal</h2>
-<p>No <a href="profissional.html">perfil profissional</a>, apresento experiências e indicadores de projetos em que atuei. No <a href="academico.html">perfil acadêmico</a>, reúno questões de pesquisa e publicações com links para os trabalhos originais.</p>
-<p>O <a href="https://sites.google.com/view/ricardoaldana/">acervo no Google Sites</a> continua disponível para consulta.</p>
-<h2 id="fontes-e-uso-dos-materiais">Fontes e uso dos materiais</h2>
-<p>Os resultados profissionais descrevem experiências específicas. Para consultar métodos, autoria e limites dos estudos, acesse os textos originais indicados em cada referência. Para sugerir uma correção ou solicitar material, <a href="contato.html">entre em contato</a>.</p>
+<figure><img src="/ativos/movimentos.svg" alt="Aprendizagem, estratégia e resultados em um ciclo contínuo."><figcaption><strong>Três movimentos</strong>O que aprendemos muda nossas escolhas. As escolhas orientam a ação. Os resultados nos dão novas perguntas.</figcaption></figure>
+</section>
+<section class="conviccoes"><span class="area">Na prática</span><h2>Princípios que orientam minhas escolhas</h2>
+<ul class="grid">
+<li><h3>Aprendizagem contínua</h3><p>Aprendemos na execução, nas conversas difíceis, nos erros e nas celebrações. O que fazemos com essa experiência muda o que vem a seguir.</p></li>
+<li><h3>Teoria e prática</h3><p>Levo as questões do trabalho para a pesquisa e volto com outras formas de observar, decidir e agir.</p></li>
+<li><h3>Tecnessência</h3><p>Quanto do potencial tecnológico de uma organização já foi comprado, mas ainda não foi aprendido? Antes de adquirir mais, procuro descobrir o que podemos fazer com o que já temos.</p></li>
+<li><h3>Humanidade e tecnologia</h3><p>Uso a inteligência artificial para explorar alternativas e ampliar minha capacidade de realizar. Cabe a mim avaliar as escolhas e responder por elas.</p></li>
+<li><h3>Conhecimento compartilhado</h3><p>Ao compartilhar o que aprendo, abro espaço para que outras pessoas questionem, adaptem e ampliem minhas ideias.</p></li>
+<li><h3>Realidade e resultados</h3><p>Confronto os modelos com a experiência de quem executa o trabalho. Acompanho os resultados e revejo minhas hipóteses.</p></li>
+</ul></section>
+<section id="fontes-e-uso-dos-materiais"><span class="area">Sobre o portal</span><h2>Aprender fazendo</h2>
+<p>Este portal é uma experiência de Tecnessência. Com Quarto, GitHub Pages e apoio da inteligência artificial, aprendo a construir e manter um espaço próprio para publicar com autonomia e baixo custo.</p>
+<p>Nas <a href="/publicacoes.html">publicações</a>, você encontra as referências e os estudos em coautoria. Consulte os originais para conhecer os métodos e os limites de cada trabalho. Para sugerir correções ou trocar experiências, <a href="/contato.html">entre em contato</a>.</p></section>
 </div>
+<style>
+
+.ideias .manifesto{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(165px,1fr);gap:6%;background:white;font-size:clamp(17px,1.65cqw,20px);line-height:1.68}
+.ideias p+p{margin-top:1em}
+.ideias .verso{font:normal clamp(24px,2.6cqw,34px)/1.28 Georgia,serif;letter-spacing:-.02em;border-left:3px solid #7f8fb2;padding-left:20px}
+.ideias figure{align-self:start;color:#415575;font-size:15px;line-height:1.5}
+.ideias figure img{width:100%;max-width:240px;height:auto;display:block;margin:0 auto 16px}
+.ideias figure strong{display:block;font:23px Georgia,serif;margin-bottom:7px}
+.ideias section:last-child{background:#e2e8f3}
+@container(max-width:730px){.ideias .manifesto{display:block}.ideias figure{margin-top:25px;border-top:1px solid #bdcadd;padding-top:18px}.ideias figure img{max-width:165px}}
+
+</style>
 ```

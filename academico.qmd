@@ -21,7 +21,7 @@ title: "Perfil acadêmico"
 <div class="a-ficha">
 <span class="area">Formação acadêmica</span>
 <h3>Administração</h3>
-<p>Mestrado na Universidade Federal de Santa Catarina (UFSC), com início previsto para fevereiro de 2027.</p>
+<p>Sou mestrando em Administração na Universidade Federal de Santa Catarina (UFSC).</p>
 <h3>Especializações</h3>
 <p>Psicologia Organizacional e Pedagogia Empresarial pela Universidade Norte do Paraná (UNOPAR).</p>
 <h3>Ciências Econômicas</h3>
@@ -33,7 +33,7 @@ title: "Perfil acadêmico"
 <div><span class="area">Ambiente de pesquisa</span>
 <h2>Lab ENGIN · UFSC</h2>
 <a href="https://www.linkedin.com/company/lab-engin/posts/">Lab ENGIN no LinkedIn ↗︎</a></div>
-<div><p>Sou pesquisador do Laboratório de Engenharia da Integração e Governança do Conhecimento e da Aprendizagem em Rede da Universidade Federal de Santa Catarina (Lab ENGIN – UFSC).</p>
+<div><p>Sou pesquisador titular do Laboratório de Engenharia da Integração e Governança do Conhecimento e da Aprendizagem em Rede da Universidade Federal de Santa Catarina (Lab ENGIN – UFSC).</p>
 <p>Em parceria com colegas do grupo, pesquiso temas como universidades corporativas em rede, gestão do conhecimento e governança multinível. Essas parcerias também me levaram a estudar inovação aberta e desenvolvimento territorial.</p></div>
 </section>
 
@@ -78,8 +78,8 @@ title: "Perfil acadêmico"
 <section class="a-final">
 <div><span class="area">Produção científica</span>
 <h2>Publicações</h2>
-<p>Reúno no acervo artigos, capítulos de livros e trabalhos apresentados em congressos, com sínteses e acesso aos textos originais.</p></div>
-<a class="cta" href="https://sites.google.com/view/ricardoaldana/publicacoes">Explore minhas publicações ↗︎</a>
+<p>Reúno no acervo artigos, capítulos de livros e trabalhos apresentados em congressos, com sínteses e links para as publicações.</p></div>
+<a class="cta" href="/publicacoes.html">Explore minhas publicações →</a>
 </section>
 </div>
 <dialog id="ia-comunidade" aria-labelledby="ia-titulo" aria-describedby="ia-resumo">

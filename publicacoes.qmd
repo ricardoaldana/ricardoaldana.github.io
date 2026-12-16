@@ -1,0 +1,101 @@
+---
+title: "Publicações"
+---
+
+```{=html}
+<div class="tm tm-claro">
+<p><span class="tm-tag">Pesquisa · Produção científica</span></p>
+<h1>Publicações</h1>
+<p>Artigos, capítulos de livros e trabalhos em congressos. Aqui compartilho o que investigo com outros pesquisadores sobre aprendizagem, gestão do conhecimento, pessoas e inovação.</p>
+</div>
+<div class="pf acervo">
+<section><span class="area">Tema 01</span><h2>Educação corporativa e aprendizagem</h2>
+<div class="galeria">
+<article>
+<div class="fonte"><b>2026</b><span>Cadernos Cajuína</span></div>
+<h3>Universidade Corporativa em Rede (UCR): uma revisão integrativa da literatura</h3>
+<p class="autores">Santos, Couto, Aldana, Arruda, Freire e Cunha</p>
+<p>A revisão organiza a literatura em cinco eixos e identifica duas lacunas para comparar a maturidade das universidades corporativas em rede. Faltam estudos empíricos e critérios comuns de avaliação.</p>
+<a href="https://doi.org/10.52641/cadcajv11i2.1921" aria-label="Acessar artigo — Universidade Corporativa em Rede (UCR): uma revisão integrativa da literatura">Acessar artigo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2026</b><span>Revista DCS</span></div>
+<h3>Práticas de gestão do conhecimento em universidades corporativas em rede</h3>
+<p class="autores">Santos, Aldana, Couto, Arruda, Souza e Freire</p>
+<p>Como o conhecimento circula entre equipes? O estudo examina o papel da governança e da aprendizagem colaborativa na aplicação do que as pessoas aprendem.</p>
+<a href="https://doi.org/10.54899/dcs.v23i88.4951" aria-label="Acessar artigo — Práticas de gestão do conhecimento em universidades corporativas em rede">Acessar artigo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2025</b><span>Congresso · CIKI</span></div>
+<h3>Assessment of the Maturity of a Corporate Education System Based on the Networked Corporate University (UCR) Model: A Case Study of Company X</h3>
+<p class="autores">Santos, Couto, Aldana, Freire e Silva</p>
+<p>Aplicamos o modelo de Universidade Corporativa em Rede para avaliar a maturidade da educação corporativa em uma empresa brasileira e identificar oportunidades de integração com a estratégia.</p>
+<a href="https://proceeding.ciki.ufsc.br/index.php/ciki/article/view/1676" aria-label="Ver nos anais — Assessment of the Maturity of a Corporate Education System Based on the Networked Corporate University (UCR) Model: A Case Study of Company X">Ver nos anais ↗︎</a>
+</article>
+</div></section>
+<section><span class="area">Tema 02</span><h2>Gestão de pessoas e trabalho</h2>
+<div class="galeria">
+<article>
+<div class="fonte"><b>2025</b><span>Capítulo · Perspectivas em Engenharia, Mídias e Gestão do Conhecimento</span></div>
+<h3>Trabalho remoto e gestão do conhecimento: uma revisão integrativa</h3>
+<p class="autores">Ricardo Aldana e Patrícia de Sá Freire</p>
+<p>A revisão examina como liderança, tecnologia, organização do trabalho e fatores psicossociais influenciam o compartilhamento de conhecimento em equipes remotas.</p>
+<a href="https://doi.org/10.54715/arque.978-65-84549-56-2.010" aria-label="Acessar capítulo — Trabalho remoto e gestão do conhecimento: uma revisão integrativa">Acessar capítulo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2025</b><span>Revista Cidadania e Acesso à Justiça</span></div>
+<h3>Em busca da balança perfeita: competências necessárias para o exercício da liderança na magistratura</h3>
+<p class="autores">Raquel de Almeida Bittencourt e Ricardo Aldana</p>
+<p>Que competências ajudam magistrados a liderar equipes? O artigo discute a combinação de competências técnicas, gerenciais e socioemocionais na prestação jurisdicional.</p>
+<a href="https://doi.org/10.26668/IndexLawJournals/2526-026X/2024.v10i2.11010" aria-label="Acessar artigo — Em busca da balança perfeita: competências necessárias para o exercício da liderança na magistratura">Acessar artigo ↗︎</a>
+</article>
+</div></section>
+<section><span class="area">Tema 03</span><h2>Governança e inovação</h2>
+<div class="galeria">
+<article>
+<div class="fonte"><b>2026</b><span>Veredas do Direito</span></div>
+<h3>Interfaces entre inovação aberta e governança multinível: uma revisão integrativa</h3>
+<p class="autores">Couto, Santos, Aldana, Silva, Schmitz, Mathias e Freire</p>
+<p>A revisão investiga como a governança multinível favorece a troca de conhecimentos e a colaboração entre instituições em iniciativas de inovação aberta.</p>
+<a href="https://doi.org/10.18623/rvd.v23.6683" aria-label="Acessar artigo — Interfaces entre inovação aberta e governança multinível: uma revisão integrativa">Acessar artigo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2026</b><span>Veredas do Direito</span></div>
+<h3>Governança multinível e política de coesão: uma revisão integrativa da literatura sobre suas contribuições para o planejamento territorial</h3>
+<p class="autores">Couto, Santos, Aldana, Rigo, Schmitz, Silva e Freire</p>
+<p>O estudo analisa como a articulação entre níveis de governo e o desenvolvimento de capacidades institucionais contribuem para o planejamento territorial.</p>
+<a href="https://doi.org/10.18623/rvd.v23.5641" aria-label="Acessar artigo — Governança multinível e política de coesão: uma revisão integrativa da literatura sobre suas contribuições para o planejamento territorial">Acessar artigo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2026</b><span>Revista DCS</span></div>
+<h3>Governança multinível como paradigma emergente: convergências, desafios e interfaces com a governança pública</h3>
+<p class="autores">Couto, Santos, Aldana, Arruda e Freire</p>
+<p>A pesquisa discute como eficiência gerencial, legitimidade democrática e colaboração entre instituições se articulam na criação de valor público.</p>
+<a href="https://doi.org/10.54899/dcs.v23i87.4480" aria-label="Acessar artigo — Governança multinível como paradigma emergente: convergências, desafios e interfaces com a governança pública">Acessar artigo ↗︎</a>
+</article>
+<article>
+<div class="fonte"><b>2019</b><span>Capítulo · Novas Edições Acadêmicas</span></div>
+<h3>Gestão do conhecimento e inovação em sistemas regionais de inovação</h3>
+<p class="autores">Macedo, Nunes, Aldana, Anjos, Labiak Júnior e Otowicz</p>
+<p>O capítulo explora como a circulação do conhecimento entre os atores da hélice sêxtupla pode estimular a inovação e o desenvolvimento regional.</p>
+<a href="https://www.researchgate.net/publication/335822186_Gestao_do_Conhecimento_e_Inovacao_em_Sistemas_Regionais_de_Inovacao" aria-label="Consultar registro — Gestão do conhecimento e inovação em sistemas regionais de inovação">Consultar registro ↗︎</a>
+</article>
+</div></section>
+</div>
+<style>
+
+.acervo .galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.acervo section:nth-child(even){background:#edf1f7}
+.acervo article{display:flex;flex-direction:column;align-items:start;border:1px solid #c2cee0;border-top:3px solid #647d9e;background:white;padding:clamp(19px,2.25cqw,34px);border-radius:5px}
+.acervo .fonte{display:flex;align-items:center;gap:12px;font:600 14px/1.4 'Segoe UI',Arial,sans-serif;color:#435978;margin-bottom:18px}
+.acervo .fonte b{background:#e6edf7;padding:4px 8px;border-radius:4px}
+.acervo h3{font-size:clamp(22px,2.2cqw,30px);text-wrap:pretty;overflow-wrap:anywhere}
+.acervo .autores{font-size:14px;color:#4d627e;margin-bottom:15px}
+.acervo article p:last-of-type{margin-bottom:22px}
+.acervo article a{margin-top:auto;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border:1px solid #8094af;padding:8px 16px;border-radius:5px;font-weight:600;font-size:15px;color:#27344a}
+.acervo article a:is(:focus-visible,:hover){background:#27344a;color:white}
+@container(min-width:1050px){.acervo section:first-child .galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container(max-width:750px){.acervo .galeria{grid-template-columns:1fr}}
+
+</style>
+```
