@@ -1,7 +1,7 @@
 project:
   type: default
   output-dir: docs
-  resources: [ativos, estilos.css, menu.js]
+  resources: [ativos, estilos.css, menu.js, parceria, mobile, consultoria]
 lang: pt-BR
 format:
   html:
