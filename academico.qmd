@@ -6,7 +6,7 @@ title: "Perfil acadêmico"
 <div class="tm tm-claro">
 <p><span class="tm-tag">Sobre · Perfil acadêmico</span></p>
 <h1>Como as organizações aprendem, inovam e evoluem?</h1>
-<p>Investigo como a aprendizagem organizacional e a individual podem mudar a estratégia e os resultados de uma organização.</p>
+<p>Investigar como a aprendizagem organizacional e a individual podem impactar a estratégia e os resultados das organizações é meu principal interesse acadêmico.</p>
 </div>
 
 <div class="pf acad">
@@ -14,8 +14,8 @@ title: "Perfil acadêmico"
 <div>
 <span class="area">Quem sou</span>
 <h2>Entre a experiência e a investigação</h2>
-<p class="lead">Atuo em desenvolvimento humano e organizacional. Quando uma equipe encontra uma solução para um problema do dia a dia, como essa descoberta passa a fazer parte da rotina de outras equipes?</p>
-<p>Levo questões como essa para a pesquisa. Volto às organizações com novas hipóteses e, às vezes, com motivos para rever decisões que pareciam óbvias.</p>
+<p class="lead">De um lado, está minha atuação em desenvolvimento humano e organizacional. Ela é fonte de observações, experiências e dados. De outro, a pesquisa acadêmica me permite abordar as questões do dia a dia de forma disciplinada, sistemática e crítica.</p>
+<p>É nessa interação entre prática e teoria que construo não só o meu aprendizado, mas também o meu legado de realizações e contribuições para uma sociedade melhor.</p>
 <div class="a-links"><a href="https://lattes.cnpq.br/6762685337556328" aria-label="Currículo Lattes"><svg viewBox="0 0 140 140" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M113 14C53-8 10 42 28 92L59 98C38 35 71 18 113 14ZM30 96L44 132C97 131 148 97 113 40C121 93 74 108 30 96Z"/><circle cx="82" cy="61" r="19.5"/></svg>Lattes</a><a href="https://orcid.org/0009-0006-5623-8183" aria-label="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 11v5m0-8v.1M11 8h2a4 4 0 0 1 0 8h-2Z"/></svg>ORCID</a></div>
 </div>
 <div class="a-ficha">
@@ -31,36 +31,36 @@ title: "Perfil acadêmico"
 
 <section class="a-lab">
 <div><span class="area">Ambiente de pesquisa</span>
-<h2>Lab ENGiN · UFSC</h2>
-<a href="https://www.linkedin.com/company/lab-engin/posts/">Lab ENGiN no LinkedIn ↗︎</a></div>
-<div><p>Sou pesquisador do Laboratório de Engenharia da Integração e Governança do Conhecimento e da Aprendizagem em Rede da UFSC, coordenado pela Prof.ª Dra. Patrícia de Sá Freire. No laboratório, estudamos como pessoas e instituições se organizam para produzir, compartilhar e aplicar conhecimento.</p>
-<p>Em coautoria com colegas do grupo, pesquiso universidades corporativas em rede, gestão do conhecimento e governança multinível. Essas parcerias também me levaram a estudar inovação aberta e desenvolvimento territorial.</p></div>
+<h2>Lab ENGIN · UFSC</h2>
+<a href="https://www.linkedin.com/company/lab-engin/posts/">Lab ENGIN no LinkedIn ↗︎</a></div>
+<div><p>Sou pesquisador do Laboratório de Engenharia da Integração e Governança do Conhecimento e da Aprendizagem em Rede da Universidade Federal de Santa Catarina (Lab ENGIN – UFSC).</p>
+<p>Em parceria com colegas do grupo, pesquiso temas como universidades corporativas em rede, gestão do conhecimento e governança multinível. Essas parcerias também me levaram a estudar inovação aberta e desenvolvimento territorial.</p></div>
 </section>
 
 <section class="a-ia">
-<span class="area">Projeto em destaque · Lab ENGiN</span>
+<span class="area">Projeto em destaque · Lab ENGIN</span>
 <h2>IA Gente</h2>
 <p class="a-sub">Conectando pessoas, tecnologia e aprendizagem contínua.</p>
-<p class="lead">Sob a coordenação da Prof.ª Dra. Patrícia de Sá Freire, investigamos no IA Gente como a inteligência artificial pode ampliar as capacidades de quem trabalha com gestão de pessoas. Como aproveitar as sugestões da IA e preservar a autonomia de quem decide?</p>
+<p class="lead">O IA Gente é uma comunidade de estudos e trocas vinculada ao Lab ENGIN e coordenada pela Prof.ª Dra. Patrícia de Sá Freire. Reunimos líderes e profissionais de RH para investigar como a inteligência artificial pode ampliar as capacidades de quem trabalha com gestão de pessoas.</p>
 <figure class="a-diag">
-<h3>Coprodução TransHumana</h3>
-<p>Como a IA pode ajudar um líder a preparar uma conversa de desenvolvimento com alguém da equipe?</p>
+<h3>Coprodução Transhumana</h3>
+<p>A coprodução transhumana combina as capacidades das pessoas com os recursos da inteligência artificial em uma colaboração ética. No IA Gente, exploramos como essa parceria pode ajudar líderes e equipes a aprender com a experiência, criar soluções e tomar decisões no trabalho.</p>
 <ul>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-3a7 6 0 0 1 14 0v3 M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><b>Contexto humano</b><span>O líder conhece a trajetória do profissional e traz exemplos do trabalho sem expor dados pessoais à IA.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><b>Apoio da IA</b><span>A IA sugere perguntas e oferece outros pontos de vista sobre a situação.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6M6 10l3 3 5-6"/></svg><b>Julgamento crítico</b><span>O líder confere os fatos, identifica possíveis vieses e adapta as perguntas à realidade da equipe.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h14v11H9l-5 4v-4H3zM20 8h2v11h-3v3l-4-3h-5M7 8h6"/></svg><b>Diálogo</b><span>Líder e profissional confrontam percepções, revêm hipóteses e decidem juntos o que desenvolver.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-3a7 6 0 0 1 14 0v3 M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><b>Singularidade humana</b><span>As pessoas trazem experiência, criatividade e sensibilidade para interpretar o contexto e definir o que importa.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><b>Capacidades da IA</b><span>A IA ajuda a organizar informações, identificar padrões e propor alternativas que ampliam as possibilidades de escolha.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6M6 10l3 3 5-6"/></svg><b>Responsabilidade ética</b><span>Cabe às pessoas verificar informações, reconhecer vieses e responder pelos efeitos de suas decisões.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h14v11H9l-5 4v-4H3zM20 8h2v11h-3v3l-4-3h-5M7 8h6"/></svg><b>Colaboração</b><span>Na interação com a IA, as pessoas questionam sugestões, reformulam ideias e constroem soluções para situações reais.</span></li>
 </ul>
-<figcaption><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg> Ética, governança e responsabilidade humana orientam a colaboração</figcaption>
+<figcaption><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg> O objetivo é inovar e trabalhar com mais eficiência, preservando a autonomia de quem decide.</figcaption>
 </figure>
-<p class="a-ref">A Coprodução TransHumana orienta as práticas do grupo. Exemplo ilustrativo inspirado no <a href="https://doi.org/10.54715/arque.978-65-84549-44-9">manual de Coprodução TransHumana</a>, de Patrícia de Sá Freire e Demis Marques (2024).</p>
+<p class="a-ref">Síntese elaborada a partir de Freire e Marques (2024, pp. 10–11 e 175). <a href="https://doi.org/10.54715/arque.978-65-84549-44-9">Consultar o manual ↗︎</a></p>
 <div class="a-lib"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v16M7 4v16M11 4v16M15 5l5 14M1 21h22"/></svg><div><h3>Comunidade e Biblioteca IA Gente</h3>
 <p>Sou responsável pela Biblioteca IA Gente. Nela, reunimos pesquisas, ferramentas, métodos e experiências para apoiar profissionais de RH e lideranças no uso da IA no trabalho.</p><div class="bar"><a id="ia-abrir" href="https://chat.whatsapp.com/IhT5mUZyfkb7w7nz2tOkJH" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 17A10 10 0 1 1 7 20.6L2 22Z"/><path d="M8 7l2 3-1 1q1 3 4 4l1-1 3 1.5q0 3-4 2Q6 15 6.8 8Z"/></svg> Comunidade IA Gente</a><a href="https://drive.google.com/drive/folders/1iIDTcO1LFxvOGF_vHBwB58P3QL6NP_F5?usp=sharing" target="_blank" rel="noopener noreferrer">Acessar biblioteca ↗︎</a></div></div></div>
 </section>
 
 <section class="a-temas">
 <span class="area">Áreas de pesquisa</span>
-<h2>As questões que orientam minhas pesquisas</h2>
+<h2>Questões e Temas</h2>
 <div class="a-grid">
 <div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-3v8"/></svg><h3>Aprendizagem organizacional e educação corporativa</h3>
 <p>Como saber se uma universidade corporativa em rede ajuda a organização a aprender?</p>
@@ -84,7 +84,7 @@ title: "Perfil acadêmico"
 </div>
 <dialog id="ia-comunidade" aria-labelledby="ia-titulo" aria-describedby="ia-resumo">
 <header><h2 id="ia-titulo" tabindex="-1" autofocus>Comunidade IA Gente</h2><form method="dialog"><button aria-label="Fechar" type="submit">×</button></form></header>
-<p id="ia-resumo">No IA Gente, comunidade de estudos do Lab ENGiN/UFSC, exploramos a Coprodução TransHumana na prática. Reunimos líderes e profissionais de RH para trocar experiências sobre o uso da IA na gestão de pessoas.</p>
+<p id="ia-resumo">No IA Gente, comunidade de estudos do Lab ENGIN/UFSC, exploramos como aplicar o conceito de coprodução transhumana à gestão de pessoas. Líderes e profissionais de RH compartilham experiências e aprendem em rede.</p>
 <p>Compartilhe o que aprendeu com ética e generosidade. Conecte pessoas e convide gestores que possam contribuir com o grupo.</p>
 <div class="bar"><a class="cta" href="https://chat.whatsapp.com/IhT5mUZyfkb7w7nz2tOkJH" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 17A10 10 0 1 1 7 20.6L2 22Z"/><path d="M8 7l2 3-1 1q1 3 4 4l1-1 3 1.5q0 3-4 2Q6 15 6.8 8Z"/></svg> Solicitar entrada no WhatsApp</a></div>
 <div class="bar"><strong>Ao entrar</strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSe_H43-nYXfjPiBTQ5KWLecnr7wafoJoAmBW6roYyMiSkk-8A/viewform?usp=send_form" target="_blank" rel="noopener noreferrer">Preencher formulário</a></div>
@@ -195,5 +195,6 @@ body:has(#ia-comunidade[open]){overflow:hidden}
 .acad .a-diag ul li:nth-child(n){padding:15px 0;border-left:0;gap:5px 9px}
 .acad .a-diag li+li{border-top:1px solid #bdcadd}
 }
+.acad .a-diag li{align-content:start}
 </style>
 ```
