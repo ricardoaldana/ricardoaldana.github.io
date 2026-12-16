@@ -5,24 +5,195 @@ title: "Perfil acadêmico"
 ```{=html}
 <div class="tm tm-claro">
 <p><span class="tm-tag">Sobre · Perfil acadêmico</span></p>
-<h1 id="pesquisa-em-gestão-de-pessoas-e-educação-corporativa">Pesquisa em gestão de pessoas e educação corporativa</h1>
-<p>Sou mestrando em Administração na Universidade Federal de Santa Catarina (UFSC) e pesquisador colaborador do Lab ENGIN.</p>
+<h1>Como as organizações aprendem, inovam e evoluem?</h1>
+<p>Investigo como a aprendizagem organizacional e a individual podem mudar a estratégia e os resultados de uma organização.</p>
 </div>
-<div class="miolo">
-<h2 id="questões-de-pesquisa">Questões de pesquisa</h2>
-<p>Como o conhecimento produzido em uma equipe passa a orientar decisões em outras áreas? Estudo essa questão no contexto das universidades corporativas e da gestão do conhecimento. Também investigo o uso de inteligência artificial na gestão de pessoas.</p>
-<h2 id="formação">Formação</h2>
-<p>Sou graduado em Ciências Econômicas pela Universidade do Estado do Rio de Janeiro (UERJ), com especializações em Psicologia Organizacional e Pedagogia Empresarial.</p>
-<h2 id="publicações-selecionadas">Publicações selecionadas</h2>
-<h3 id="práticas-de-gestão-do-conhecimento-em-universidades-corporativas-em-rede">Práticas de gestão do conhecimento em universidades corporativas em rede</h3>
-<p>Santos et al.&nbsp;· Revista DCS, 2026</p>
-<p>O estudo examina como as universidades corporativas compartilham, armazenam e aplicam conhecimento. A análise aponta dificuldades para integrar práticas de capacitação ao uso estratégico do que as pessoas aprendem.</p>
-<p><a href="https://doi.org/10.54899/dcs.v23i88.4951">Ler o artigo na Revista DCS</a></p>
-<h3 id="governança-multinível-e-política-de-coesão">Governança multinível e política de coesão</h3>
-<p>Couto et al.&nbsp;· Veredas do Direito, 2026</p>
-<p>A revisão reúne 11 estudos sobre a coordenação entre níveis de governo e as condições que favorecem ou limitam o planejamento territorial.</p>
-<p><a href="https://doi.org/10.18623/rvd.v23.5641">Ler a revisão em Veredas do Direito</a></p>
-<h2 id="perfis-e-acervo">Perfis e acervo</h2>
-<p><a href="https://lattes.cnpq.br/6762685337556328">Currículo Lattes</a> · <a href="https://orcid.org/0009-0006-5623-8183">ORCID</a> · <a href="https://sites.google.com/view/ricardoaldana/publicacoes">Acervo de publicações no Google Sites</a></p>
+
+<div class="pf acad">
+<section class="a-bio">
+<div>
+<span class="area">Quem sou</span>
+<h2>Entre a experiência e a investigação</h2>
+<p class="lead">Atuo em desenvolvimento humano e organizacional. Quando uma equipe encontra uma solução para um problema do dia a dia, como essa descoberta passa a fazer parte da rotina de outras equipes?</p>
+<p>Levo questões como essa para a pesquisa. Volto às organizações com novas hipóteses e, às vezes, com motivos para rever decisões que pareciam óbvias.</p>
+<div class="a-links"><a href="https://lattes.cnpq.br/6762685337556328" aria-label="Currículo Lattes"><svg viewBox="0 0 140 140" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M113 14C53-8 10 42 28 92L59 98C38 35 71 18 113 14ZM30 96L44 132C97 131 148 97 113 40C121 93 74 108 30 96Z"/><circle cx="82" cy="61" r="19.5"/></svg>Lattes</a><a href="https://orcid.org/0009-0006-5623-8183" aria-label="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 11v5m0-8v.1M11 8h2a4 4 0 0 1 0 8h-2Z"/></svg>ORCID</a></div>
 </div>
+<div class="a-ficha">
+<span class="area">Formação acadêmica</span>
+<h3>Administração</h3>
+<p>Mestrado na Universidade Federal de Santa Catarina (UFSC), com início previsto para fevereiro de 2027.</p>
+<h3>Especializações</h3>
+<p>Psicologia Organizacional e Pedagogia Empresarial pela Universidade Norte do Paraná (UNOPAR).</p>
+<h3>Ciências Econômicas</h3>
+<p>Graduação pela Universidade do Estado do Rio de Janeiro (UERJ).</p>
+</div>
+</section>
+
+<section class="a-lab">
+<div><span class="area">Ambiente de pesquisa</span>
+<h2>Lab ENGiN · UFSC</h2>
+<a href="https://www.linkedin.com/company/lab-engin/posts/">Lab ENGiN no LinkedIn ↗︎</a></div>
+<div><p>Sou pesquisador do Laboratório de Engenharia da Integração e Governança do Conhecimento e da Aprendizagem em Rede da UFSC, coordenado pela Prof.ª Dra. Patrícia de Sá Freire. No laboratório, estudamos como pessoas e instituições se organizam para produzir, compartilhar e aplicar conhecimento.</p>
+<p>Em coautoria com colegas do grupo, pesquiso universidades corporativas em rede, gestão do conhecimento e governança multinível. Essas parcerias também me levaram a estudar inovação aberta e desenvolvimento territorial.</p></div>
+</section>
+
+<section class="a-ia">
+<span class="area">Projeto em destaque · Lab ENGiN</span>
+<h2>IA Gente</h2>
+<p class="a-sub">Conectando pessoas, tecnologia e aprendizagem contínua.</p>
+<p class="lead">Sob a coordenação da Prof.ª Dra. Patrícia de Sá Freire, investigamos no IA Gente como a inteligência artificial pode ampliar as capacidades de quem trabalha com gestão de pessoas. Como aproveitar as sugestões da IA e preservar a autonomia de quem decide?</p>
+<figure class="a-diag">
+<h3>Coprodução TransHumana</h3>
+<p>Como a IA pode ajudar um líder a preparar uma conversa de desenvolvimento com alguém da equipe?</p>
+<ul>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-3a7 6 0 0 1 14 0v3 M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><b>Contexto humano</b><span>O líder conhece a trajetória do profissional e traz exemplos do trabalho sem expor dados pessoais à IA.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><b>Apoio da IA</b><span>A IA sugere perguntas e oferece outros pontos de vista sobre a situação.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M16 16l6 6M6 10l3 3 5-6"/></svg><b>Julgamento crítico</b><span>O líder confere os fatos, identifica possíveis vieses e adapta as perguntas à realidade da equipe.</span></li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h14v11H9l-5 4v-4H3zM20 8h2v11h-3v3l-4-3h-5M7 8h6"/></svg><b>Diálogo</b><span>Líder e profissional confrontam percepções, revêm hipóteses e decidem juntos o que desenvolver.</span></li>
+</ul>
+<figcaption><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg> Ética, governança e responsabilidade humana orientam a colaboração</figcaption>
+</figure>
+<p class="a-ref">A Coprodução TransHumana orienta as práticas do grupo. Exemplo ilustrativo inspirado no <a href="https://doi.org/10.54715/arque.978-65-84549-44-9">manual de Coprodução TransHumana</a>, de Patrícia de Sá Freire e Demis Marques (2024).</p>
+<div class="a-lib"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v16M7 4v16M11 4v16M15 5l5 14M1 21h22"/></svg><div><h3>Comunidade e Biblioteca IA Gente</h3>
+<p>Sou responsável pela Biblioteca IA Gente. Nela, reunimos pesquisas, ferramentas, métodos e experiências para apoiar profissionais de RH e lideranças no uso da IA no trabalho.</p><div class="bar"><a id="ia-abrir" href="https://chat.whatsapp.com/IhT5mUZyfkb7w7nz2tOkJH" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 17A10 10 0 1 1 7 20.6L2 22Z"/><path d="M8 7l2 3-1 1q1 3 4 4l1-1 3 1.5q0 3-4 2Q6 15 6.8 8Z"/></svg> Comunidade IA Gente</a><a href="https://drive.google.com/drive/folders/1iIDTcO1LFxvOGF_vHBwB58P3QL6NP_F5?usp=sharing" target="_blank" rel="noopener noreferrer">Acessar biblioteca ↗︎</a></div></div></div>
+</section>
+
+<section class="a-temas">
+<span class="area">Áreas de pesquisa</span>
+<h2>As questões que orientam minhas pesquisas</h2>
+<div class="a-grid">
+<div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-3v8"/></svg><h3>Aprendizagem organizacional e educação corporativa</h3>
+<p>Como saber se uma universidade corporativa em rede ajuda a organização a aprender?</p>
+<p>Estudo a maturidade dos sistemas de educação corporativa e o papel da governança multinível na articulação entre equipes, lideranças e instituições parceiras.</p></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M8 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M22 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M10 8l-4 7M14 8l4 7M8 18h8"/></svg><h3>Gestão do conhecimento e inovação</h3>
+<p>Em que condições o conhecimento que circula entre equipes e organizações se transforma em inovação?</p>
+<p>Investigo como as redes de colaboração e a governança do conhecimento favorecem a criação, o compartilhamento e a aplicação de ideias em projetos de inovação aberta.</p></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M2 21v-2a7 6 0 0 1 14 0v2M15 5a3.4 3.4 0 0 1 0 6.5M18 14q4 1 4 6"/></svg><h3>Gestão de pessoas e desempenho organizacional</h3>
+<p>O que permite que uma equipe mobilize suas competências para alcançar os resultados que busca?</p>
+<p>Examino como a liderança, as relações de trabalho e as escolhas de gestão influenciam o desempenho coletivo, inclusive em equipes que trabalham a distância.</p></div>
+</div>
+<div class="a-faixa"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><div><span class="area">Tema transversal</span><h3>Inteligência artificial e gestão de pessoas</h3>
+<p>Nos três eixos, investigo o que muda quando incorporamos a IA ao trabalho. Quem aprende com a ferramenta? Que conhecimento fica na equipe? Como avaliar os efeitos sobre as decisões e os resultados?</p></div></div>
+</section>
+<section class="a-final">
+<div><span class="area">Produção científica</span>
+<h2>Publicações</h2>
+<p>Reúno no acervo artigos, capítulos de livros e trabalhos apresentados em congressos, com sínteses e acesso aos textos originais.</p></div>
+<a class="cta" href="https://sites.google.com/view/ricardoaldana/publicacoes">Explore minhas publicações ↗︎</a>
+</section>
+</div>
+<dialog id="ia-comunidade" aria-labelledby="ia-titulo" aria-describedby="ia-resumo">
+<header><h2 id="ia-titulo" tabindex="-1" autofocus>Comunidade IA Gente</h2><form method="dialog"><button aria-label="Fechar" type="submit">×</button></form></header>
+<p id="ia-resumo">No IA Gente, comunidade de estudos do Lab ENGiN/UFSC, exploramos a Coprodução TransHumana na prática. Reunimos líderes e profissionais de RH para trocar experiências sobre o uso da IA na gestão de pessoas.</p>
+<p>Compartilhe o que aprendeu com ética e generosidade. Conecte pessoas e convide gestores que possam contribuir com o grupo.</p>
+<div class="bar"><a class="cta" href="https://chat.whatsapp.com/IhT5mUZyfkb7w7nz2tOkJH" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 17A10 10 0 1 1 7 20.6L2 22Z"/><path d="M8 7l2 3-1 1q1 3 4 4l1-1 3 1.5q0 3-4 2Q6 15 6.8 8Z"/></svg> Solicitar entrada no WhatsApp</a></div>
+<div class="bar"><strong>Ao entrar</strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSe_H43-nYXfjPiBTQ5KWLecnr7wafoJoAmBW6roYyMiSkk-8A/viewform?usp=send_form" target="_blank" rel="noopener noreferrer">Preencher formulário</a></div>
+<div class="bar"><strong>Recursos</strong><a href="https://drive.google.com/drive/folders/1iIDTcO1LFxvOGF_vHBwB58P3QL6NP_F5?usp=sharing" target="_blank" rel="noopener noreferrer">Biblioteca</a><a href="https://drive.google.com/file/d/1pw4kMkgKhjmgiXObjeyM3mqnoOuxplJo/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Manual</a><a href="https://forms.gle/XCv3iZYPDpnbrYzz5" target="_blank" rel="noopener noreferrer">Agente IA Gente</a></div>
+</dialog>
+<script>
+(()=>{
+ const d=document.getElementById('ia-comunidade'),a=document.getElementById('ia-abrir');
+ if(!d.showModal)return;
+ a.setAttribute('aria-haspopup','dialog');
+ a.setAttribute('aria-controls',d.id);
+ a.addEventListener('click',e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();d.showModal();d.scrollTop=0;
+ });
+ d.addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});
+ d.addEventListener('click',e=>{
+   if(e.target!==d)return;
+   const b=d.getBoundingClientRect();
+   if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close();
+ });
+})();
+</script>
+<style>
+.acad p+p{margin-top:12px}
+.acad a:not(.cta){color:#344e72;text-underline-offset:4px}
+.acad a:focus-visible{outline:3px solid #526789;outline-offset:4px}
+.acad .a-bio,.acad .a-lab,.acad .a-final{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:26px 5%}
+.acad .a-ficha,.acad .a-diag,.acad .a-faixa{background:white;border:1px solid #becce0;border-radius:7px;padding:clamp(18px,2.2cqw,32px)}
+.acad .a-ficha h3{font-size:21px;margin:15px 0 3px}
+.acad .a-ficha p,.acad .a-diag p{font-size:15px;line-height:1.5}
+.acad .a-links{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.acad .a-links a{display:inline-flex;align-items:center;padding:9px 15px;gap:8px;border:1px solid #7f8fb2;border-radius:5px;font-weight:600;text-decoration:none}
+.acad .a-links a:hover{background:#e2e8f3}
+.acad svg{display:block;flex:none;width:29px;height:29px;color:#405d84}
+.acad .a-links svg,.acad figcaption svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round}
+.acad .a-lab{background:white;grid-template-columns:1fr 2fr}
+.acad .a-ia{background:#edf1f7}
+.acad .a-ia h2{margin-bottom:4px}
+.acad .a-sub{font:normal clamp(21px,2.2cqw,29px)/1.25 Georgia,serif;color:#405979;letter-spacing:-.02em}
+.acad .a-ia .lead{margin-top:16px;max-width:89ch}
+.acad .a-diag{margin-top:24px}
+.acad .a-diag h3{margin-bottom:6px}
+.acad .a-diag figcaption{border-top:1px solid #bdcadd;display:flex;gap:9px;align-items:center;justify-content:center;padding-top:14px;color:#405979;font-size:14px}
+.acad .a-ref{font-size:14px;color:#435978;margin-top:10px;max-width:none}
+.acad .a-lib,.acad .a-faixa{display:flex;gap:18px;align-items:start;margin-top:29px}
+.acad .a-lib h3,.acad .a-faixa h3{margin-bottom:6px}
+.acad .a-lib a{display:inline-block;margin-top:10px}
+.acad .a-temas{background:white}
+.acad .a-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 3%;margin-top:26px}
+.acad .a-grid>div{border-top:1px solid #90a4c2;padding-top:18px;display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:13px}
+.acad .a-grid h3{margin:0;text-wrap:balance}
+.acad .a-grid p{margin:0}
+.acad .a-grid p:first-of-type{font-weight:600;line-height:1.46;color:#344e72}
+.acad .a-faixa{background:#edf1f7}
+.acad .a-faixa h3{margin-top:5px}
+.acad .a-faixa p{max-width:none}
+.acad .a-final{background:#e2e8f3;grid-template-columns:1fr auto}
+@container(max-width:890px){
+.acad .a-grid{grid-template-columns:1fr}
+.acad .a-grid>div{display:block}
+.acad .a-grid h3,.acad .a-grid p{margin-top:10px}
+}
+@container(max-width:715px){
+.acad .a-bio,.acad .a-lab,.acad .a-final{grid-template-columns:1fr}
+.acad .a-final a{justify-self:start}
+.acad .a-lib,.acad .a-faixa{display:block}
+.acad .a-lib svg,.acad .a-faixa svg{margin-bottom:10px}
+.acad .a-links a{padding:9px 11px;font-size:15px}
+}
+
+#ia-comunidade{box-sizing:border-box;margin:auto;border:0;border-radius:12px;background:#f5f7fb;color:#27344a;padding:24px 30px 30px;width:min(558px,94vw);max-width:94vw;max-height:92dvh;box-shadow:0 16px 56px #101a2e38;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+#ia-comunidade::backdrop{background:rgba(16,28,48,.46)}
+#ia-comunidade header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #cbd5e3;padding-bottom:12px;margin-bottom:16px}
+#ia-comunidade h2{margin:0;font:normal 30px/1.15 Georgia,serif;letter-spacing:-.6px;outline:none}
+#ia-comunidade button{display:grid;place-items:center;background:none;color:#27344a;font:28px/1 Arial;width:40px;height:40px;border:0;cursor:pointer;border-radius:50%;margin-right:-7px;padding:0}
+#ia-comunidade button:hover{background:#e2e8f3}
+#ia-comunidade p{margin:10px 0}
+#ia-comunidade .bar{align-items:center;gap:9px;margin:13px 0 0}
+#ia-comunidade .bar:first-of-type{border-bottom:1px solid #cbd5e3;padding:6px 0 20px}
+#ia-comunidade strong{width:80px;text-align:right;font:500 15px "Segoe UI",Arial;color:#41516b;margin-right:5px}
+#ia-comunidade .bar a{padding:9px 12px;font-size:15px}
+#ia-comunidade .cta{border:0}
+#ia-comunidade :is(a,button):focus-visible{outline:2px solid #647ea2;outline-offset:2px}
+body:has(#ia-comunidade[open]){overflow:hidden}
+.acad .a-lib .bar a{display:inline-flex;margin:0;text-decoration:none}
+.acad .a-lib .bar a:hover,.acad .a-lib .bar a:focus-visible{color:white}
+.acad .a-lib .bar svg{width:20px;height:20px;margin:0;color:inherit}
+@media(max-width:570px){
+#ia-comunidade{padding:16px 18px 22px;font-size:15px}
+#ia-comunidade h2{font-size:25px}
+#ia-comunidade strong{text-align:left;width:100%}
+#ia-comunidade .bar a{font-size:14px;padding:8px 9px}
+#ia-comunidade .bar{gap:7px}
+}
+ 
+.acad .a-diag>p{max-width:none}
+.acad .a-diag ul{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;margin-top:20px;border-top:1px solid #bdcadd}
+.acad .a-diag li{display:grid;grid-template-columns:29px 1fr;gap:6px 13px;align-content:center;padding:22px 8% 22px 1%;font-size:clamp(14px,1.4cqw,16px);line-height:1.45}
+.acad .a-diag li:nth-child(even){border-left:1px solid #bdcadd;padding:22px 1% 22px 8%}
+.acad .a-diag li:nth-child(n+3){border-top:1px solid #bdcadd}
+.acad .a-diag li svg{grid-row:span 2;width:26px;height:26px}
+.acad .a-diag b{font-size:17px;color:#344e72}
+.acad .a-diag ul:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 38% 50%,#52678926 10px,#526789 11px 12px,transparent 13px),radial-gradient(circle at 62% 50%,#52678926 10px,#526789 11px 12px,transparent 13px),white}
+@container(max-width:730px){
+.acad .a-diag ul{display:block}
+.acad .a-diag ul:after{display:none}
+.acad .a-diag ul li:nth-child(n){padding:15px 0;border-left:0;gap:5px 9px}
+.acad .a-diag li+li{border-top:1px solid #bdcadd}
+}
+</style>
 ```
