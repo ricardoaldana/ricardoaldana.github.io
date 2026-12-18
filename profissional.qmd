@@ -3,183 +3,177 @@ title: "Perfil profissional"
 ---
 
 ```{=html}
-<div class="tm tm-claro">
-<p><span class="tm-tag">Sobre · Perfil profissional</span></p>
-
-<h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
-
-<p>Entenda os negócios, aperfeiçoe os processos, domine as tecnologias. Mas, ao encontrar um ser humano, seja apenas outro ser humano.</p>
-
-<p style="text-align:right; font-style:italic; font-size:0.85em;">Livre inspiração em C. G. Jung.</p>
-</div>
-
-<div class="pf">
-<section class="metodo">
-<span class="area">Como trabalho</span>
-
-<h2>Cada resultado é o ponto de partida para o próximo.</h2>
-
-<p class="lead">Aprendizagem não é apenas sala de aula. Acontece quando compreendemos onde queremos chegar e avaliamos o tamanho do gap. Quando conhecemos nosso time, seu potencial e seu momento de competências. Quando compartilhamos conhecimentos, questionamos, experimentamos e inovamos. Quando acompanhamos, avaliamos e revemos nossas decisões. Nas conversas difíceis e nas celebrações. Com a mão na massa. Aprendizagem é o motor para reiniciar em um novo patamar!</p>
-
-<figure class="aprende" aria-label="Ciclo de aprendizagem no trabalho">
-<ol>
-<li>
-<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="M11 13 21 3m-4 4V3l4-2v4l2 1-3 2z"/></svg>
-<small aria-hidden="true">01</small>
-<b>Definir a meta</b>
-<span>Comparar o resultado atual com o objetivo do negócio.</span>
-</li>
-<li>
-<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M15 5a3.4 3.4 0 0 1 0 6.5M18 14q4 1 4 6"/></svg>
-<small aria-hidden="true">02</small>
-<b>Ouvir a equipe</b>
-<span>Identificar competências, dificuldades e potencial.</span>
-</li>
-<li>
-<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h13v10H8l-5 4zM19 8h3v13l-5-4h-6"/></svg>
-<small aria-hidden="true">03</small>
-<b>Criar soluções</b>
-<span>Trocar experiências e construir alternativas em conjunto.</span>
-</li>
-<li>
-<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="white"/><path d="m8 13 3 3 5-6"/></svg>
-<small aria-hidden="true">04</small>
-<b>Testar na prática</b>
-<span>Aplicar a solução e acompanhar a execução no trabalho.</span>
-</li>
-<li>
-<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16l5-6 3 3 6-8m-5 0h5v5"/></svg>
-<small aria-hidden="true">05</small>
-<b>Avaliar resultados</b>
-<span>Rever o scorecard da operação e definir ajustes.</span>
-</li>
-</ol>
-<figcaption><span>O que a equipe aprende orienta o próximo ciclo.</span></figcaption>
-</figure>
-</section>
-
-
-<section class="recursos">
-<span class="area">Como construo soluções</span>
-<h2>Ferramentas de trabalho</h2>
-<p class="lead">Aprender está no DNA das pessoas. Cuidar das pessoas também é criar condições para que aprendam umas com as outras no trabalho e na vida. Com base em evidências científicas e na experiência das equipes, combino métodos de gestão, ferramentas e tecnologias que se ajustem à rotina e aos objetivos do negócio.</p>
-<ul class="grid">
-<li><h3>Estratégia e desenvolvimento organizacional</h3>
-<p>Elaboro diagnósticos organizacionais, conduzo pesquisas de clima e cultura e apoio a gestão da mudança. Elaboro e aplico programas de avaliação de desempenho, performance e gestão de talentos. Com as equipes, facilito iniciativas de gestão por objetivos em todas suas dimensões.</p></li>
-<li><h3>Liderança, talentos e desempenho</h3>
-<p>Desenvolvo programas de formação de líderes e planos de sucessão. Estruturo ciclos de avaliação e preparo gestores para conversar sobre desempenho, dar feedback e construir planos de desenvolvimento e performance.</p></li>
-<li><h3>Aprendizagem e educação corporativa</h3>
-<p>Estruturo universidades corporativas, trilhas de aprendizagem e programas de integração. Formo multiplicadores e avalio como as pessoas aplicam o que aprenderam no trabalho.</p></li>
-<li><h3>Conhecimento, dados e tecnologia</h3>
-<p>Organizo o compartilhamento de conhecimentos entre equipes, desenvolvo indicadores com People Analytics e apoio a implantação de sistemas de RH. Investigo aplicações da inteligência artificial na gestão de pessoas.</p></li>
-</ul>
-</section>
-
-<section class="caso">
-<span class="area">Case · Sutherland · Integração de novos profissionais</span>
-<h2>Da aprendizagem à certificação na operação</h2>
-<p class="lead">Na Sutherland, multinacional de consultoria e transformação digital, atuei na área de planejamento e análise financeira (FP&amp;A). Um dos meus principais projetos foi formar uma equipe de aproximadamente 50 profissionais para processar pedidos de uma grande empresa global de tecnologia.</p>
-<div class="desafio">
-<div><h3>O desafio</h3>
-<p>Profissionais de Administração, Contabilidade e áreas afins precisavam dominar os sistemas de <em>Order Processing</em>, lidar com exigências financeiras, tributárias e articular o trabalho entre equipes de diferentes países. A operação seguia padrões globais rigorosos de produtividade e qualidade.</p></div>
-<div><h3>Minha atuação</h3>
-<p>Apoiei a seleção, conduzi a integração, a capacitação inicial e geri a equipe durante a formação e a prática supervisionada (<em>nesting</em>). Acompanhei a transição para a operação, monitorei os resultados e conduzi treinamentos de atualização conforme as necessidades da equipe.</p></div>
-</div>
-<figure class="aprende certifica" aria-label="Etapas obrigatórias para obter a licença para operar">
-<ol>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v17H5zM9 2h6v4H9zM8 13l3 3 5-6"/></svg><small aria-hidden="true">01</small><b>Permanência</b><span>Seguir no programa desde a integração.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg><small aria-hidden="true">02</small><b>Conhecimento</b><span>Demonstrar domínio dos conteúdos exigidos.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h6v-5h6V9h6M4 7l3 3 6-7"/></svg><small aria-hidden="true">03</small><b>Aprovação</b><span>Passar em cada módulo da formação.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10M6 12l4-4 3 3 5-5"/></svg><small aria-hidden="true">04</small><b>Operação</b><span>Processar pedidos em condições reais.</span></li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg><small aria-hidden="true">05</small><b>Qualidade</b><span>Manter o padrão exigido durante a avaliação.</span></li>
-
-</ol>
-<figcaption>Uma vez cumpridas as cinco etapas, o profissional recebia a Licença para Operar (<em>License to Operate</em>, LTO).</figcaption>
-</figure>
-<div class="retencao">
-<div><span class="area">Retenção aos 90 dias</span>
-<p>Dos profissionais contratados para o programa, <strong>98% permaneciam em operação</strong> após 90 dias. O resultado superou a meta em 28 pontos percentuais.</p></div>
-<div class="barras">
-<div>Meta <span><span style="width:70%"></span></span><b>70%</b></div>
-<div>Resultado <span><span style="width:98%"></span></span><b>98%</b></div>
-</div>
-</div>
-</section>
-
-<section class="evidencia">
-<span class="area">Projetos em que atuei</span>
-<h2>Outras Entregas e Resultados</h2>
-<div class="entregas">
-<div><h3>Funcional Health Tech</h3>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="M11 13 21 3m-4 4V3l4-2v4l2 1-3 2z"/></svg>Gestão de desempenho</b><strong>98%</strong><p>de engajamento no ciclo de gestão de desempenho.</p></div>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M15 5a3.4 3.4 0 0 1 0 6.5M18 14q4 1 4 6"/></svg>Cultura e ambiente</b><strong>89%</strong><p>de favorabilidade na dimensão Cultura e Ambiente da pesquisa interna.</p></div>
-</div>
-<div><h3>GVT</h3>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>Academia de Líderes</b><strong>+35%</strong><p>no engajamento na Academia de Líderes.</p></div>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14q3 0 3 3v9q0 3-3 3h-9l-6 4v-4q-2 0-2-3V6q0-3 3-3zM7 9h10M7 13h6"/></svg>Clima organizacional</b><strong>+20 p.p.</strong><p>na favorabilidade da pesquisa de clima da área de DHO.</p></div>
-</div>
-<div><h3>TIM Brasil</h3>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="8.5"/><path d="M10 2h4m-2 0v3m6 3 2-2m-8 4v4l3 2"/></svg>Novos consultores</b><strong>−20%</strong><p>no tempo de formação de novos consultores.</p></div>
-<div><b><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12v13h-8m2 0 3 4M6 13h5l5-5M2 22v-5q0-4 4-4m4 9v-6"/><circle cx="6" cy="8" r="3"/></svg>Formação de instrutores</b><strong>15 → 60</strong><p>A capacidade de formar instrutores de atendimento e suporte quadruplicou.</p></div>
-</div>
-</div>
-</section>
-
-<section class="historia">
-
-<span class="area">Aprendizagem e Experiência</span>
-<h2>Trajetória Profissional</h2>
-
-
-<ul class="timeline">
-<li><b>Building 8</b><span>Consultoria em desenvolvimento e transformação organizacional, do diagnóstico à construção de soluções com as equipes.</span></li>
-<li><b>Funcional Health Tech</b><span>Cultura, gestão de desempenho, educação corporativa, People Analytics e tecnologia aplicada à gestão de pessoas.</span></li>
-<li><b>Sutherland</b><span>Implantação de operações, integração, formação técnica e certificação internacional de novos profissionais.</span></li>
-<li><b>GVT</b><span>Educação executiva, desenvolvimento de lideranças, sucessão, desempenho e clima organizacional.</span></li>
-<li><b>TIM Brasil</b><span>Formação de instrutores e desenvolvimento de equipes comerciais, de atendimento e de suporte.</span></li>
-</ul>
-</section>
-
-<section class="pesquisa">
-<span class="area">Prática e pesquisa</span>
-<h2>Da experiência à pesquisa. Da pesquisa à prática.</h2>
-<p class="lead">O que uma equipe aprende hoje pode mudar a estratégia da organização amanhã? E como as decisões da organização mudam o que as pessoas têm oportunidade de aprender?</p>
-<p>Hoje, concilio consultoria e pesquisa. No Lab ENGIN da UFSC, investigo inteligência artificial na gestão de pessoas e o papel das universidades corporativas. Volto ao trabalho com novas perguntas e, às vezes, com razões para rever o que eu julgava saber.</p>
-<a class="cta" href="/academico.html">Conheça meu perfil acadêmico →</a>
-</section>
-</div>
 <style>
-.pf .desafio,.pf .retencao{display:grid;grid-template-columns:1fr 1fr;gap:22px 4%;margin-top:25px}
-.pf .desafio>div{border-top:1px solid #aabbd2;padding-top:18px}
-.pf .certifica figcaption{display:block;height:auto;margin:14px 0 0;text-align:center}
-.pf .certifica figcaption:before,.pf .certifica figcaption:after{display:none}
-.pf .certifica ol{padding-left:0}
-.pf .retencao{align-items:center;background:#fff;border:1px solid #bdcadd;border-radius:7px;padding:22px 2.5%;margin-top:20px}
-.pf .retencao p{margin-top:8px}
-.pf .barras>div{display:grid;grid-template-columns:5.5em auto 3.1em;align-items:center;gap:10px;font-size:15px}
-.pf .barras>div+div{margin-top:14px}
-.pf .barras span,.pf .barras span span{display:block;height:10px;background:#e7edf6;border-radius:3px}
-.pf .barras span span{background:#7f8fb2}
-.pf .barras div+div span span{background:#27344a}
-.pf .barras b{font:normal 23px Georgia,serif;text-align:right}
-.pf .entregas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px}
-.pf .entregas>div{background:white;border:1px solid #bdcadd;border-radius:7px;display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0}
-.pf .entregas h3{background:#e6edf7;padding:16px 19px;margin:0;border-radius:6px 6px 0 0}
-.pf .entregas>div>div{margin:0 19px;padding:18px 0;border-top:1px solid #d4deeb}
-.pf .entregas b svg{flex:none;color:#405d84}.pf .entregas b{display:flex;align-items:center;gap:9px;font-size:15px;color:#435b7d}
-.pf .entregas strong{display:block;margin:6px 0;font:normal clamp(36px,4cqw,54px)/1.15 Georgia,serif;letter-spacing:-.04em}
-.pf .entregas p{font-size:16px;line-height:1.45}
-@container(max-width:800px){
-.pf .entregas{grid-template-columns:1fr}
-.pf .entregas>div{grid-row:auto;grid-template-rows:auto auto;grid-template-columns:1fr 1fr}
-.pf .entregas h3{grid-column:1/-1}
-.pf .retencao{grid-template-columns:1fr;padding:18px}
+#perfil{--ink:#27344a;--sea:#206b6b;--rule:#cad5df;background:#fafbfd;color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}
+#perfil section,.mast{padding:clamp(34px,4vw,66px) max(5%,(100% - 1080px)/2);border-bottom:1px solid var(--rule)}
+#perfil .mast,.tools,.jump{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#perfil .mast{padding-block:24px;justify-content:space-between;background:white}
+.mast strong{font:24px Georgia}.mast small{display:block;color:#526789;margin-top:3px;font-size:14px}
+.tools svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.5;display:block}
+#perfil .btn{display:inline-block;padding:9px 15px;background:#27344a;color:white;border-radius:5px;font-size:14px}
+#perfil .lead,#perfil #research{background:linear-gradient(108deg,#ecf1f7,#f6f9fc)}
+#perfil h1,#perfil h2,#perfil h3{font:normal clamp(32px,3.1vw,52px)/1.1 Georgia;letter-spacing:-.035em;text-wrap:balance;margin:10px 0 24px}
+#perfil h1{font-size:clamp(39px,4.5vw,74px);margin:0 0 30px;max-width:32ch}
+#perfil h3{font-size:clamp(26px,2.35vw,38px);margin:10px 0 15px}
+.split{display:grid;grid-template-columns:1.12fr 1fr;gap:6%;align-items:center}
+#perfil p{max-width:72ch;margin:0 0 15px;text-wrap:pretty}
+#perfil .lead p{font-size:18px;margin:0}
+#perfil blockquote{font:italic 19px/1.48 Georgia;padding-left:24px;border-left:2px solid #749a9e;margin:0;color:#425471}
+#perfil cite{display:block;font:13px Arial;margin-top:10px}
+#perfil .jump{margin-top:30px;gap:10px 26px}
+.jump a,.link{font-size:14px;color:var(--sea);font-weight:600}
+#perfil a:hover,.link:hover{text-decoration:underline;text-underline-offset:4px}
+#perfil .k{font:bold 12px/1.4 Arial;letter-spacing:1.35px;text-transform:uppercase;color:#526789}
+.orbit{position:relative;width:min(100%,415px);aspect-ratio:1;margin:auto}
+.orbit svg{width:100%;height:100%}.hub,.orbit button{position:absolute;transform:translate(-50%,-50%);text-align:center}
+.hub{top:50%;left:50%;font:clamp(16px,1.55vw,25px)/1.1 Georgia;color:var(--sea)}
+.orbit button{font-size:14px;font-weight:600;line-height:1.2;width:31%;text-wrap:balance}
+.orbit b{display:block;width:48px;line-height:46px;border:1px solid #879fb1;border-radius:50%;margin:0 auto 6px;background:#fafbfd;font:22px/46px Georgia}
+.orbit [aria-pressed=true] b,.orbit button:hover b{background:var(--sea);color:white;box-shadow:0 0 0 6px #dcecea}
+.example{border-left:2px solid #749a9e;padding-left:16px;color:#455775}
+#perfil #resultados{background:#e9eff5}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.chart{text-align:left;background:white;padding:20px 16px;display:flex;flex-direction:column;gap:7px;border-radius:8px;box-shadow:0 2px 6px #283d5310;font-size:15px;line-height:1.4}
+.chart:hover{box-shadow:0 4px 14px #283d5330;color:var(--ink)}
+.chart strong{font:clamp(31px,3.1vw,49px) Georgia;color:var(--sea);letter-spacing:-1px}
+.chart svg{margin:auto 0 6px;width:100%;padding-top:14px;fill:#27344a;font:16px Arial}
+#perfil .chart .k{font-size:11px;letter-spacing:.7px}
+#perfil details{border-top:1px solid #bfcedb;padding:18px 0}
+#perfil .more{margin-top:24px;padding-bottom:0}
+#perfil summary{cursor:pointer;display:flex;gap:12px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+#perfil summary b{flex:0 0 34%}#perfil summary:after{content:'+';margin-left:auto;color:var(--sea);font:26px Georgia}
+#perfil [open]>summary:after{content:'−'}#perfil details p{margin:12px 0}
+#perfil dl{display:grid;grid-template-columns:1fr 3fr;margin:0;gap:14px 20px}
+#perfil dt{font-weight:bold}#perfil dd{margin:0}
+#perfil #traj{background:white}
+#perfil #contato{background:#27344a;color:white}
+#perfil #contato .k,#contato a{color:#d8e8ee}
+#perfil #contato .btn{background:white;color:#27344a}
+#perfil dialog{width:min(92%,590px);padding:38px;border:0;border-radius:10px;color:#27344a}
+#perfil dialog::backdrop{background:#15253bc4}
+.close{position:absolute;right:15px;top:5px;font-size:30px}
+.print{display:none}
+@media screen and (max-width:1150px){.cards{grid-template-columns:1fr 1fr}.chart svg{max-width:220px}}
+@media screen and (max-width:960px){.split{grid-template-columns:1fr;gap:22px}.process{gap:14px}.orbit{width:min(96%,400px)}.hub{font-size:19px}#perfil section{scroll-margin-top:80px}}
+@media screen and (max-width:600px){#perfil{font-size:15px}#perfil h1{font-size:35px}#perfil h2{font-size:30px}#perfil .lead p,#perfil blockquote{font-size:16px}.mast strong{display:block}.mast{font-size:0}.mast strong:after{content:'Especialista em Gente e Cultura';display:block;font:16px/1.6 Arial}.orbit button{font-size:12px}.orbit b{width:38px;line-height:36px;font-size:18px}.hub{font-size:16px}.chart{padding:14px 10px;font-size:14px}.chart strong{font-size:27px}.chart .link{font-size:13px}.cards{gap:8px}.chart svg{font-size:20px}#perfil summary{display:grid;grid-template-columns:1fr auto;gap:4px}#perfil summary span{grid-row:2}#perfil summary:after{grid-area:1/2}#perfil dl{grid-template-columns:1fr;gap:5px}#perfil dd{margin-bottom:10px}}
+@page{size:A4;margin:10mm}
+@media print{
+*{print-color-adjust:exact}
+aside,.saltar,footer,#perfil .tools,#perfil .jump:not(#contato .jump),#perfil .files,#perfil .more,.hub,.orbit svg,.process>div:last-child,.chart .link,#perfil summary:after,#perfil #research p:first-of-type,#perfil dialog{display:none!important}
+main{margin:0!important;padding:0!important;display:block!important;min-height:0}
+#perfil{font:13px/1.35 Arial}
+#perfil .mast,#perfil section{padding:10px 16px}
+#perfil .mast{font-size:16px}.mast strong{font-size:26px}
+#perfil h1{font-size:30px;max-width:none;margin-bottom:10px}
+#perfil h2{font-size:22px;margin:2px 0 7px}
+#perfil .k{font-size:10px}
+#perfil .lead p,#perfil blockquote{font-size:13px}
+#perfil cite{font-size:11px;margin-top:3px}
+.process{display:block}.orbit{width:auto;display:flex;aspect-ratio:auto;gap:8px}
+.orbit button{position:static;transform:none;font-size:11px;width:auto;flex:1}.orbit b{display:inline;background:none!important;color:#206b6b!important;border:0;box-shadow:none!important;font:bold 12px Arial;margin-right:3px}
+.cards{grid-template-columns:repeat(4,1fr);gap:7px}
+.chart{padding:8px;font-size:12px;gap:3px}.chart strong{font-size:25px}.chart svg{padding:0;height:44px;margin-bottom:0}
+#perfil .chart .k{font-size:9px}
+#perfil details{padding:3px 0}#perfil summary b{flex-basis:38%}
+#perfil dl{gap:3px 5px;grid-template-columns:1fr 3.8fr;font-size:12px}
+#perfil p{margin:0;max-width:none}
+#perfil #contato .jump:not(.files){display:flex;margin:0;gap:16px}
+#contato a{font-size:12px}.print{display:block;margin-top:4px}
 }
-@container(max-width:680px){
-.pf .desafio,.pf .entregas>div{grid-template-columns:1fr}
-.pf .barras>div{font-size:13px;gap:6px}
-.pf .barras b{font-size:19px}
-.pf .certifica figcaption{text-align:left}
+.saltar:not(:focus){clip-path:inset(100%);pointer-events:none}
+#perfil .lead p{max-width:80ch;margin:0 0 .65em}
+#perfil .principle{display:inline-block;color:var(--sea);font-weight:bold}
+#perfil .line details{border:0;padding:0}
+#perfil .line summary{display:flex;align-items:flex-start;flex-direction:column;gap:8px;font-size:15px;padding:0 12px 0 0}
+#perfil .line summary b{flex:auto;font-size:16px}
+#perfil .line summary:after{margin:0;line-height:1}
+#perfil .line summary:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--sea);margin-top:-9px}
+#perfil .line details[open] summary:before,#perfil .line summary:hover:before{background:var(--sea)}
+#perfil .line p{padding:18px 20px;background:#edf3f8;margin:14px 0 0;max-width:none;border-left:3px solid var(--sea)}
+@media screen and (min-width:1060px){
+.line{display:grid;grid-template-columns:repeat(5,1fr);margin-top:45px;border-top:2px solid #a2b9c8}
+.line details,.line details::details-content{display:contents}
+.line summary{grid-row:1;grid-column:var(--n)}
+.line p{grid-column:1/-1;grid-row:2}
+.line details:not([open]) p{display:none}
 }
+@media screen and (max-width:1059px){
+#perfil .line details{border-left:2px solid #a2b9c8;padding:10px 0 14px 20px}
+#perfil .line summary{position:relative;padding-right:26px}
+#perfil .line summary:before{position:absolute;left:-29px;top:12px}
+#perfil .line summary:after{position:absolute;right:0}
+}
+@media print{
+#perfil .mast,#perfil section{padding:7px 16px}
+#perfil .lead p{margin:0 0 3px;max-width:none}
+#perfil .principle{font-size:11px}
+#perfil .line summary{display:grid;grid-template-columns:145px 1fr;font-size:12px;gap:3px}
+#perfil .line summary b{font-size:12px}
+#perfil .line summary:before,#perfil .line p{display:none}
+.chart{font-size:11.5px;line-height:1.25}
+}
+@media screen and (min-width:1060px){#perfil .line summary b{flex:none;min-height:2.7em}#perfil .line summary:after{margin-top:auto}}
+@media screen{
+.orbit{container-type:inline-size;width:100%;max-width:470px}
+.orbit button{font-size:3.55cqw;width:23%;padding:0;line-height:1.1}
+.orbit b{width:9cqw;font:5cqw/9cqw Georgia;margin-bottom:1cqw}
+.hub{font-size:4cqw}
+.dim{cursor:pointer;stroke:#e0ebf1}
+.dim text{fill:#253c59;stroke:none;font:bold 15px Arial}
+.dim:hover,.dim:focus-visible,.dim[aria-pressed=true]{stroke:#206967}
+.dim:hover text,.dim:focus-visible text,.dim[aria-pressed=true] text{fill:white}
+#perfil .guide{font-size:15px;margin-bottom:16px}
+#perfil .foundations summary{font-weight:bold;color:var(--sea)}
+#perfil .foundations a{text-decoration:underline}
+}
+@media print{
+#perfil .guide,#perfil .foundations,.orbit svg{display:none!important}
+#perfil .layers{display:block;text-align:center;font-size:11px;margin-top:5px}
+#perfil .mast,#perfil section{padding:6px 16px}
+}
+@media screen{.layers{display:none}}
+
+#perfil .orbit .dim:focus{outline:none}
+#perfil .dim:focus-visible path:first-child{filter:drop-shadow(0 0 2px #182f49)}
+#perfil .dim:focus-visible text{text-decoration:underline}
+
 </style>
+<article id="perfil">
+<header class="mast"><div><strong>Ricardo Aldana</strong> · Especialista em Gente e Cultura<small>DHO  ·  Educação Corporativa  ·  Performance  ·  Tecnologia de RH</small></div><div class="tools"><a href="https://wa.me/5541987233333" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 17A10 10 0 1 1 7 20.6L2 22Z"/><path d="M8 7l2 3-1 1q1 3 4 4l1-1 3 1.5q0 3-4 2Q6 15 6.8 8Z"/></svg></a><a href="mailto:ricardoaldana.info@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a><a href="https://www.linkedin.com/in/ricardoaldanapro" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path stroke-width="2.4" d="M7 10v7M7 6.6v.1M11.5 10v7m0-4c0-4 6-4 6 0v4"/></svg></a><a class="btn" download="Ricardo_Aldana_Curriculo.pdf" href="/ativos/Ricardo_Aldana_Curriculo.pdf">Currículo ↓</a></div></header>
+<section class="lead"><h1>Conecto pessoas, processos e tecnologia para gerar resultados.</h1>
+<p>Começo pelos resultados. Onde estamos, aonde precisamos chegar e em quanto tempo? Com a equipe, identifico o que as pessoas precisam fazer, como fazer e com quais ferramentas. Os processos favorecem esse trabalho? O que precisamos aprender? Onde a tecnologia pode acelerar a mudança? É daí que surgem os planos e as ações para desenvolver pessoas e transformar o negócio.</p>
+<a class="principle" href="https://ricardoaldana.github.io/site.html">Manifesto da Aprendizagem ↗</a>
+<div class="jump"><a href="#metodo">Como trabalho ↓</a><a href="#resultados">Resultados ↓</a><a href="#areas">Onde posso contribuir ↓</a><a href="/contato.html">Contatos</a></div></section>
+<section id="metodo"><span class="k">Como trabalho</span><h2>A aprendizagem começa pelos resultados que queremos alcançar.</h2><p class="guide">Selecione uma das quatro etapas ou explore as cinco dimensões que influenciam todo o ciclo no anel externo.</p>
+<div class="split process"><div class="orbit"><svg viewBox="0 0 400 400"><g transform="rotate(0 200 200)" fill="#739399"><path d="M245 94 Q290 110 305 151" stroke="#739399" fill="none" stroke-width="2"/><path d="M297 147L308 158L309 143Z"/></g><g transform="rotate(90 200 200)" fill="#739399"><path d="M245 94 Q290 110 305 151" stroke="#739399" fill="none" stroke-width="2"/><path d="M297 147L308 158L309 143Z"/></g><g transform="rotate(180 200 200)" fill="#739399"><path d="M245 94 Q290 110 305 151" stroke="#739399" fill="none" stroke-width="2"/><path d="M297 147L308 158L309 143Z"/></g><g transform="rotate(270 200 200)" fill="#739399"><path d="M245 94 Q290 110 305 151" stroke="#739399" fill="none" stroke-width="2"/><path d="M297 147L308 158L309 143Z"/></g><g class="dim" role="button" aria-label="Cultural" tabindex="0" aria-pressed="false" data-step="4"><path d="M101.02285608567783 53.260349657757615 A177 177 0 0 1 298.9771439143222 53.260349657757615" fill="none" stroke-width="38"/><path id="arc0" d="M103.81882060303157 57.40553752053282 A172 172 0 0 1 296.18117939696845 57.40553752053282" fill="none" stroke="none"/><text text-anchor="middle"><textPath href="#arc0" startOffset="50%">Cultural</textPath></text></g><g class="dim" role="button" aria-label="Organizacional" tabindex="0" aria-pressed="false" data-step="5"><path d="M308.9720811326415 60.52209661161021 A177 177 0 0 1 370.14332018108246 248.78781197960885" fill="none" stroke-width="38"/><path id="arc1" d="M305.8937737560132 64.46215037964382 A172 172 0 0 1 365.33701170139085 247.40962520052386" fill="none" stroke="none"/><text text-anchor="middle"><textPath href="#arc1" startOffset="50%">Organizacional</textPath></text></g><g class="dim" role="button" aria-label="Tecnológica" tabindex="0" aria-pressed="false" data-step="6"><path d="M366.3255938791058 260.53756536864336 A177 177 0 0 1 206.1772109163427 376.89217638237994" fill="none" stroke-width="38"/><path id="arc2" d="M206.3866078965577 382.8885213444945 A183 183 0 0 0 371.96374960382127 262.5896862285974" fill="none" stroke="none"/><text text-anchor="middle"><textPath href="#arc2" startOffset="50%">Tecnológica</textPath></text></g><g class="dim" role="button" aria-label="Liderança" tabindex="0" aria-pressed="false" data-step="7"><path d="M193.82278908365734 376.89217638237994 A177 177 0 0 1 33.67440612089422 260.5375653686434" fill="none" stroke-width="38"/><path id="arc3" d="M28.036250396178787 262.58968622859743 A183 183 0 0 0 193.61339210344232 382.8885213444945" fill="none" stroke="none"/><text text-anchor="middle"><textPath href="#arc3" startOffset="50%">Liderança</textPath></text></g><g class="dim" role="button" aria-label="Psicossocial" tabindex="0" aria-pressed="false" data-step="8"><path d="M29.85667981891754 248.78781197960888 A177 177 0 0 1 91.02791886735852 60.52209661161018" fill="none" stroke-width="38"/><path id="arc4" d="M34.66298829860915 247.40962520052386 A172 172 0 0 1 94.10622624398681 64.46215037964379" fill="none" stroke="none"/><text text-anchor="middle"><textPath href="#arc4" startOffset="50%">Psicossocial</textPath></text></g></svg><div class="hub">Aprendizagem<br>e Performance</div><button style="left:50.0%;top:22.0%" data-step="0" aria-pressed="true"><b>01</b>Estratégia</button><button style="left:78.0%;top:50.0%" data-step="1" aria-pressed="false"><b>02</b>Diagnóstico</button><button style="left:50.0%;top:78.0%" data-step="2" aria-pressed="false"><b>03</b>Iniciativas</button><button style="left:22.0%;top:50.0%" data-step="3" aria-pressed="false"><b>04</b>Analytics e Gestão</button></div><div aria-live="polite"><div class="panel" ><span class="k">Etapa 1 de 4 · Estratégia</span><h3>Que resultado precisamos alcançar?</h3><p>Com a liderança, identifico o ponto de partida, a meta e o prazo. Definimos como acompanhar o progresso e quando rever as decisões.</p><p class="example">Na Sutherland, o desafio era preparar a equipe em 90 dias para operar dentro dos padrões de qualidade e produtividade.</p></div><div class="panel" hidden><span class="k">Etapa 2 de 4 · Diagnóstico</span><h3>O que explica a distância até a meta?</h3><p>Ouço quem faz o trabalho e observo as condições de execução. O que depende de competências, processos, ferramentas ou do contexto?</p><p class="example">Na TIM, os atendentes precisavam conhecer os serviços e também se sentir à vontade para oferecer uma solução durante uma chamada receptiva.</p></div><div class="panel" hidden><span class="k">Etapa 3 de 4 · Iniciativas</span><h3>Como levar a mudança ao trabalho diário?</h3><p>Organizo uma jornada de aprendizagem, prática e acompanhamento. Com a equipe, ajusto processos e ferramentas à medida que surgem novas necessidades.</p><p class="example">Na Funcional, o Lab Leader levou o microlearning às reuniões mensais de liderança. Os temas vinham da pauta de negócios e cada encontro gerava uma tarefa prática.</p></div><div class="panel" hidden><span class="k">Etapa 4 de 4 · Analytics e Gestão</span><h3>O que mudou e o que vale manter?</h3><p>Acompanho os indicadores desde o início. Com a equipe, avalio o que funcionou, o que precisa mudar e quais práticas devem ser incorporadas e compartilhadas.</p><p class="example">Na Funcional, cruzamos comportamentos e resultados individuais para orientar decisões de desenvolvimento, reconhecimento e sucessão.</p></div><div class="panel" hidden><span class="k">Dimensão transversal · Cultural</span><h3>O que a organização valoriza na prática?</h3><p>Observo quais comportamentos são reconhecidos e como as equipes lidam com erros e novas ideias.</p><p class="example">Na Funcional, a avaliação de performance passou a considerar cinco dimensões de comportamento junto aos resultados individuais.</p></div><div class="panel" hidden><span class="k">Dimensão transversal · Organizacional</span><h3>Como as regras influenciam as decisões?</h3><p>Examino responsabilidades, processos e incentivos para entender onde facilitam ou dificultam o trabalho.</p><p class="example">Na Funcional, trabalhei com Finanças para alinhar as políticas de participação nos lucros e resultados ao ciclo de performance.</p></div><div class="panel" hidden><span class="k">Dimensão transversal · Tecnológica</span><h3>Onde a tecnologia facilita o trabalho?</h3><p>Investigo como os sistemas apoiam a execução, o acesso ao conhecimento e o acompanhamento de resultados.</p><p class="example">Na GVT, revisei a infraestrutura de educação a distância e as ferramentas de produção de conteúdos digitais.</p></div><div class="panel" hidden><span class="k">Dimensão transversal · Liderança</span><h3>Como quem lidera sustenta a mudança?</h3><p>Trabalho com os líderes para transformar indicadores em conversas, decisões e acompanhamento da equipe.</p><p class="example">Na Funcional, capacitamos líderes para escolher ações de desenvolvimento e reconhecimento com base na avaliação de cada profissional.</p></div><div class="panel" hidden><span class="k">Dimensão transversal · Psicossocial</span><h3>O que ajuda as pessoas a expor dificuldades?</h3><p>Procuro entender as relações de confiança, a autonomia e as condições para pedir ajuda e experimentar novas práticas.</p><p class="example">Na GVT, as dúvidas levantadas com a equipe de DHO orientaram a criação de um canal de comunicação e esclarecimento.</p></div><button class="link next">Próxima etapa →</button></div></div>
+<div class="layers">Cultura · Organização · Tecnologia · Liderança · Aspectos psicossociais</div>
+<details class="foundations"><summary>Fundamentos desta abordagem</summary>
+<p>O <a href="https://asq.org/quality-resources/pdca-cycle/">PDCA</a> ajuda a organizar a melhoria contínua. As <a href="https://catalogimages.wiley.com/images/db/pdf/9781118648032.excerpt.pdf">6Ds</a> orientam o desenho da jornada a partir do resultado esperado, com apoio à aplicação no trabalho.</p>
+<p>Uma pergunta conecta essas práticas à aprendizagem organizacional. O que a equipe aprendeu que passou a fazer parte das decisões e rotinas da organização? Essa reflexão se apoia nos estudos de <a href="https://doi.org/10.1287/orsc.1100.0621">Argote e Miron-Spektor</a> e no <a href="https://doi.org/10.5465/amr.1999.2202135">modelo 4I de Crossan, Lane e White</a>.</p><p>Gostaria ainda de agradecer a Chris Argyris, Donald Schön, Peter Senge, Ikujiro Nonaka, Hirotaka Takeuchi, Edgar Schein e tantos outros que influenciaram minha forma de pensar e trabalhar. Se eu continuar, este One Pager vira uma revisão de literatura. Vamos conversar mais sobre as ideias deles nas <a href="https://ricardoaldana.github.io/publicacoes.html">Publicações</a>.</p></details></section>
+<section id="resultados"><span class="k">Resultados · Projetos selecionados</span><h2>O que mudou na operação?</h2><div class="cards"><button class="chart" data-case="case0" aria-haspopup="dialog"><span class="k">Funcional Health Tech</span><strong>98%</strong><span>Ao transformar a avaliação de desempenho em um ciclo de performance, engajamos 98% do público elegível. A meta era 80%.</span><svg viewBox="0 0 245 80" aria-hidden="true"><rect x="3" y="20" width="192" height="13" fill="#a9bace"/><rect x="3" y="59" width="235" height="13" fill="#267674"/><text x="3" y="14">Meta · 80%</text><text x="3" y="53">Público elegível · 98%</text></svg><span class="link">Ver projeto ↗</span></button><button class="chart" data-case="case1" aria-haspopup="dialog"><span class="k">Sutherland</span><strong>47 de 48</strong><span>Após 90 dias de onboarding, 47 dos 48 profissionais atingiram os padrões de qualidade e produtividade, obtiveram a certificação e permaneceram na operação.</span><svg viewBox="0 0 245 80" aria-hidden="true"><circle cx="11.0" cy="10" r="6" fill="#267674"/><circle cx="30.90909090909091" cy="10" r="6" fill="#267674"/><circle cx="50.81818181818182" cy="10" r="6" fill="#267674"/><circle cx="70.72727272727272" cy="10" r="6" fill="#267674"/><circle cx="90.63636363636364" cy="10" r="6" fill="#267674"/><circle cx="110.54545454545455" cy="10" r="6" fill="#267674"/><circle cx="130.45454545454544" cy="10" r="6" fill="#267674"/><circle cx="150.36363636363637" cy="10" r="6" fill="#267674"/><circle cx="170.27272727272728" cy="10" r="6" fill="#267674"/><circle cx="190.1818181818182" cy="10" r="6" fill="#267674"/><circle cx="210.0909090909091" cy="10" r="6" fill="#267674"/><circle cx="230.0" cy="10" r="6" fill="#267674"/><circle cx="11.0" cy="29" r="6" fill="#267674"/><circle cx="30.90909090909091" cy="29" r="6" fill="#267674"/><circle cx="50.81818181818182" cy="29" r="6" fill="#267674"/><circle cx="70.72727272727272" cy="29" r="6" fill="#267674"/><circle cx="90.63636363636364" cy="29" r="6" fill="#267674"/><circle cx="110.54545454545455" cy="29" r="6" fill="#267674"/><circle cx="130.45454545454544" cy="29" r="6" fill="#267674"/><circle cx="150.36363636363637" cy="29" r="6" fill="#267674"/><circle cx="170.27272727272728" cy="29" r="6" fill="#267674"/><circle cx="190.1818181818182" cy="29" r="6" fill="#267674"/><circle cx="210.0909090909091" cy="29" r="6" fill="#267674"/><circle cx="230.0" cy="29" r="6" fill="#267674"/><circle cx="11.0" cy="48" r="6" fill="#267674"/><circle cx="30.90909090909091" cy="48" r="6" fill="#267674"/><circle cx="50.81818181818182" cy="48" r="6" fill="#267674"/><circle cx="70.72727272727272" cy="48" r="6" fill="#267674"/><circle cx="90.63636363636364" cy="48" r="6" fill="#267674"/><circle cx="110.54545454545455" cy="48" r="6" fill="#267674"/><circle cx="130.45454545454544" cy="48" r="6" fill="#267674"/><circle cx="150.36363636363637" cy="48" r="6" fill="#267674"/><circle cx="170.27272727272728" cy="48" r="6" fill="#267674"/><circle cx="190.1818181818182" cy="48" r="6" fill="#267674"/><circle cx="210.0909090909091" cy="48" r="6" fill="#267674"/><circle cx="230.0" cy="48" r="6" fill="#267674"/><circle cx="11.0" cy="67" r="6" fill="#267674"/><circle cx="30.90909090909091" cy="67" r="6" fill="#267674"/><circle cx="50.81818181818182" cy="67" r="6" fill="#267674"/><circle cx="70.72727272727272" cy="67" r="6" fill="#267674"/><circle cx="90.63636363636364" cy="67" r="6" fill="#267674"/><circle cx="110.54545454545455" cy="67" r="6" fill="#267674"/><circle cx="130.45454545454544" cy="67" r="6" fill="#267674"/><circle cx="150.36363636363637" cy="67" r="6" fill="#267674"/><circle cx="170.27272727272728" cy="67" r="6" fill="#267674"/><circle cx="190.1818181818182" cy="67" r="6" fill="#267674"/><circle cx="210.0909090909091" cy="67" r="6" fill="#267674"/><circle cx="230.0" cy="67" r="6" fill="#c7d3df"/></svg><span class="link">Ver projeto ↗</span></button><button class="chart" data-case="case2" aria-haspopup="dialog"><span class="k">GVT</span><strong>35%</strong><span>Com a reestruturação da Academia de Líderes, a participação nas ações de desenvolvimento ficou 35% acima da meta.</span><svg viewBox="0 0 245 80" aria-hidden="true"><rect x="3" y="20" width="170" height="13" fill="#a9bace"/><rect x="3" y="59" width="229.5" height="13" fill="#267674"/><text x="3" y="14">Meta · índice 100</text><text x="3" y="53">Participação · índice 135</text></svg><span class="link">Ver projeto ↗</span></button><button class="chart" data-case="case3" aria-haspopup="dialog"><span class="k">TIM Brasil · cliente</span><strong>15 → 60</strong><span>Com a formação de multiplicadores, o quadro de instrutores passou de 15 para 60.</span><svg viewBox="0 0 245 80" aria-hidden="true"><circle cx="11.0" cy="10" r="6" fill="#267674"/><circle cx="26.642857142857142" cy="10" r="6" fill="#267674"/><circle cx="42.285714285714285" cy="10" r="6" fill="#267674"/><circle cx="57.92857142857143" cy="10" r="6" fill="#267674"/><circle cx="73.57142857142857" cy="10" r="6" fill="#267674"/><circle cx="89.21428571428571" cy="10" r="6" fill="#267674"/><circle cx="104.85714285714286" cy="10" r="6" fill="#267674"/><circle cx="120.5" cy="10" r="6" fill="#267674"/><circle cx="136.14285714285714" cy="10" r="6" fill="#267674"/><circle cx="151.78571428571428" cy="10" r="6" fill="#267674"/><circle cx="167.42857142857142" cy="10" r="6" fill="#267674"/><circle cx="183.07142857142858" cy="10" r="6" fill="#267674"/><circle cx="198.71428571428572" cy="10" r="6" fill="#267674"/><circle cx="214.35714285714286" cy="10" r="6" fill="#267674"/><circle cx="230.0" cy="10" r="6" fill="#267674"/><circle cx="11.0" cy="29" r="6" fill="#91acc5"/><circle cx="26.642857142857142" cy="29" r="6" fill="#91acc5"/><circle cx="42.285714285714285" cy="29" r="6" fill="#91acc5"/><circle cx="57.92857142857143" cy="29" r="6" fill="#91acc5"/><circle cx="73.57142857142857" cy="29" r="6" fill="#91acc5"/><circle cx="89.21428571428571" cy="29" r="6" fill="#91acc5"/><circle cx="104.85714285714286" cy="29" r="6" fill="#91acc5"/><circle cx="120.5" cy="29" r="6" fill="#91acc5"/><circle cx="136.14285714285714" cy="29" r="6" fill="#91acc5"/><circle cx="151.78571428571428" cy="29" r="6" fill="#91acc5"/><circle cx="167.42857142857142" cy="29" r="6" fill="#91acc5"/><circle cx="183.07142857142858" cy="29" r="6" fill="#91acc5"/><circle cx="198.71428571428572" cy="29" r="6" fill="#91acc5"/><circle cx="214.35714285714286" cy="29" r="6" fill="#91acc5"/><circle cx="230.0" cy="29" r="6" fill="#91acc5"/><circle cx="11.0" cy="48" r="6" fill="#91acc5"/><circle cx="26.642857142857142" cy="48" r="6" fill="#91acc5"/><circle cx="42.285714285714285" cy="48" r="6" fill="#91acc5"/><circle cx="57.92857142857143" cy="48" r="6" fill="#91acc5"/><circle cx="73.57142857142857" cy="48" r="6" fill="#91acc5"/><circle cx="89.21428571428571" cy="48" r="6" fill="#91acc5"/><circle cx="104.85714285714286" cy="48" r="6" fill="#91acc5"/><circle cx="120.5" cy="48" r="6" fill="#91acc5"/><circle cx="136.14285714285714" cy="48" r="6" fill="#91acc5"/><circle cx="151.78571428571428" cy="48" r="6" fill="#91acc5"/><circle cx="167.42857142857142" cy="48" r="6" fill="#91acc5"/><circle cx="183.07142857142858" cy="48" r="6" fill="#91acc5"/><circle cx="198.71428571428572" cy="48" r="6" fill="#91acc5"/><circle cx="214.35714285714286" cy="48" r="6" fill="#91acc5"/><circle cx="230.0" cy="48" r="6" fill="#91acc5"/><circle cx="11.0" cy="67" r="6" fill="#91acc5"/><circle cx="26.642857142857142" cy="67" r="6" fill="#91acc5"/><circle cx="42.285714285714285" cy="67" r="6" fill="#91acc5"/><circle cx="57.92857142857143" cy="67" r="6" fill="#91acc5"/><circle cx="73.57142857142857" cy="67" r="6" fill="#91acc5"/><circle cx="89.21428571428571" cy="67" r="6" fill="#91acc5"/><circle cx="104.85714285714286" cy="67" r="6" fill="#91acc5"/><circle cx="120.5" cy="67" r="6" fill="#91acc5"/><circle cx="136.14285714285714" cy="67" r="6" fill="#91acc5"/><circle cx="151.78571428571428" cy="67" r="6" fill="#91acc5"/><circle cx="167.42857142857142" cy="67" r="6" fill="#91acc5"/><circle cx="183.07142857142858" cy="67" r="6" fill="#91acc5"/><circle cx="198.71428571428572" cy="67" r="6" fill="#91acc5"/><circle cx="214.35714285714286" cy="67" r="6" fill="#91acc5"/><circle cx="230.0" cy="67" r="6" fill="#91acc5"/></svg><span class="link">Ver projeto ↗</span></button></div>
+<details class="more"><summary>Mais resultados de cultura, clima e capacitação</summary>
+<p><b>Funcional · 89%</b> de favorabilidade em Cultura e Ambiente na última medição do eNPS expandido.</p>
+<p><b>GVT · +20 pontos percentuais</b> na favorabilidade do clima da equipe de DHO entre o primeiro e o segundo semestre, após ações de escuta e comunicação.</p>
+<p><b>Sutherland · 90%</b> dos participantes das reciclagens técnicas melhoraram o desempenho após o treinamento.</p>
+<p><b>TIM · 20% de redução</b> no tempo de formação de novos consultores de atendimento.</p></details></section>
+<section id="areas"><span class="k">Áreas de atuação</span><h2>Onde posso contribuir</h2><details><summary><b>Cultura e performance</b><span>Como transformar uma avaliação em decisões sobre pessoas?</span></summary><p>Estruturo ciclos de performance, pesquisas de clima e planos de sucessão. Apoio as lideranças na leitura dos dados e na escolha das ações de desenvolvimento e reconhecimento.</p><button class="link" data-case="case0">Ver projeto · Funcional Health Tech ↗</button></details><details><summary><b>Liderança e desenvolvimento</b><span>Como preparar líderes para conversas difíceis?</span></summary><p>Combino formação de líderes, coaching e mentoria com situações reais de feedback, gestão de equipes e desenvolvimento de talentos.</p><button class="link" data-case="case2">Ver projeto · GVT ↗</button></details><details><summary><b>Aprendizagem e educação corporativa</b><span>Como reduzir a distância entre o curso e a prática?</span></summary><p>Desenho jornadas de onboarding, universidades corporativas e programas de formação de multiplicadores. Acompanho a aplicação do conhecimento no trabalho.</p><button class="link" data-case="case3">Ver projeto · TIM Brasil · cliente ↗</button></details><details><summary><b>Conhecimento, dados e tecnologia</b><span>Como saber se o treinamento melhorou o desempenho?</span></summary><p>Integro indicadores operacionais, plataformas de aprendizagem e People Analytics. Na Sutherland, 90% dos participantes das reciclagens técnicas melhoraram o desempenho após o treinamento.</p><button class="link" data-case="case1">Ver projeto · Sutherland ↗</button></details></section>
+<section id="traj"><span class="k">Experiência profissional</span><h2>Minha trajetória</h2><div class="line"><details name="company" style="--n:1"><summary><b>TIM Brasil</b><span>Da formação técnica à venda consultiva no atendimento</span></summary><p>Como consultor independente, capacitei gestores, supervisores e atendentes das centrais premium em quatro cidades. Combinei o domínio técnico dos serviços com a escuta do cliente para que os atendentes reconhecessem oportunidades de venda. Depois, formei multiplicadores para ampliar o alcance da capacitação.</p></details><details name="company" style="--n:2"><summary><b>GVT</b><span>Tecnologia de RH e desenvolvimento de lideranças</span></summary><p>Como gerente de RH, reestruturei a Academia de Líderes e conduzi a avaliação de desempenho, da metodologia à operação do sistema Evolução. Também revisei a infraestrutura de educação a distância e as ferramentas de produção de conteúdos digitais.</p></details><details name="company" style="--n:3"><summary><b>Sutherland</b><span>Formação de especialistas para operações financeiras globais</span></summary><p>Como Senior Trainer em Transformações e Processos Financeiros, planejei e conduzi a capacitação técnica de equipes até a certificação operacional. Também migrei programas presenciais para EAD e conduzi ações de reciclagem após as quais 90% dos participantes melhoraram o desempenho.</p></details><details name="company" style="--n:4"><summary><b>Funcional Health Tech</b><span>Aprendizagem aplicada às decisões de liderança</span></summary><p>Como especialista em Gente e Cultura, desenvolvi o Lab Leader e o Lab Business. Levei para as reuniões de liderança atividades curtas ligadas aos indicadores em discussão. Integrei a avaliação da aprendizagem ao Balanced Scorecard e, com Finanças, elaborei políticas de PLR ligadas ao ciclo de performance.</p></details><details name="company" style="--n:5"><summary><b>Building 8</b><span>Mudança organizacional em setores estratégicos</span></summary><p>Como consultor associado, atuo por projeto em diagnóstico de cultura, mapeamento de competências, gestão da mudança e capacitação. Entre os clientes atendidos estão IPSEN, Hypera, Great Water, Agrex e Zydus.</p></details></div></section>
+<section id="research"><span class="k">Pesquisa e inovação</span><h2>Da experiência à pesquisa. Da pesquisa à prática.</h2>
+<p>Como a inteligência artificial pode mudar o que uma organização aprende e as decisões que toma?</p>
+<p>Como integrante do Lab ENGIN da UFSC, investigo aprendizagem organizacional, gestão do conhecimento e universidades corporativas em rede. No programa IA Gente, sou responsável pela Biblioteca IA Gente.</p>
+<div class="jump"><a href="https://ricardoaldana.github.io/academico.html">Perfil acadêmico ↗</a><a href="https://ricardoaldana.github.io/publicacoes.html">Publicações ↗</a></div></section>
+<section id="contato"><h2>O que sua equipe precisa alcançar?</h2>
+<div class="jump files"><a class="btn" href="/contato.html">Contatos</a><a class="btn" download="Ricardo_Aldana_Curriculo.pdf" href="/ativos/Ricardo_Aldana_Curriculo.pdf">Currículo profissional ↓</a><a class="btn" download="Ricardo_Aldana_One_Pager.pdf" href="/ativos/Ricardo_Aldana_One_Pager.pdf">Apresentação em PDF ↓</a></div>
+<a class="print" href="https://ricardoaldana.github.io/profissional.html">ricardoaldana.github.io/profissional.html</a></section>
+<dialog id="case0" aria-labelledby="q0"><button class="close" aria-label="Fechar">×</button><span class="k">Funcional Health Tech</span><h3 id="q0">Como a avaliação passou a orientar decisões?</h3><p>Transformei a avaliação de desempenho em um ciclo de gestão de performance. Cruzamos cinco dimensões comportamentais com os resultados individuais em uma matriz Nine Box adaptada.</p><p>Capacitei líderes para tomar decisões de desenvolvimento, sucessão e reconhecimento. O engajamento no ciclo completo superou a meta em 18 pontos percentuais.</p><button class="link close2">Voltar aos resultados</button></dialog><dialog id="case1" aria-labelledby="q1"><button class="close" aria-label="Fechar">×</button><span class="k">Sutherland</span><h3 id="q1">O que era preciso para obter a certificação?</h3><p>Na área de Transformações e Processos Financeiros, conduzi a capacitação técnica e acompanhei a prática supervisionada no processamento de pedidos.</p><p>A licença para operar (LTO) exigia aprovação nos módulos e cumprimento dos padrões de qualidade e produtividade. Dos 48 elegíveis, 47 cumpriram os requisitos e permaneceram na operação (97,9%).</p><button class="link close2">Voltar aos resultados</button></dialog><dialog id="case2" aria-labelledby="q2"><button class="close" aria-label="Fechar">×</button><span class="k">GVT</span><h3 id="q2">Como ampliar a participação dos líderes?</h3><p>Reestruturei a Academia de Líderes, com trilhas de aprendizagem e programas de certificação para um público de 2.000 gestores elegíveis.</p><p>A participação ficou 35% acima da meta. O gráfico usa a meta como base 100. Os 2.000 gestores representam o público elegível.</p><button class="link close2">Voltar aos resultados</button></dialog><dialog id="case3" aria-labelledby="q3"><button class="close" aria-label="Fechar">×</button><span class="k">TIM Brasil · cliente</span><h3 id="q3">Como multiplicar a capacidade de treinamento?</h3><p>Como consultor independente, capacitei lideranças e equipes de atendimento premium em quatro cidades. Um dos desafios era incorporar a venda consultiva ao atendimento receptivo.</p><p>O programa de formação de multiplicadores ampliou o quadro de 15 para 60 instrutores. Os 15 pontos escuros indicam a base inicial e os 45 claros, a expansão.</p><button class="link close2">Voltar aos resultados</button></dialog></article>
+<script>
+const all=s=>[...document.querySelectorAll('#perfil '+s)]
+let step=0
+function selectStep(i){step=i;all('.next')[0].textContent=i>=4?'Voltar ao ciclo →':i===3?'Recomeçar o ciclo →':'Próxima etapa →';all('[data-step]').forEach((e,j)=>e.setAttribute('aria-pressed',i===Number(e.dataset.step)));all('.panel').forEach((e,j)=>e.hidden=i!==j)}
+all('[data-step]').forEach(e=>{e.onclick=()=>selectStep(Number(e.dataset.step));if(e.matches('.dim'))e.onkeydown=k=>{if(['Enter',' '].includes(k.key)){k.preventDefault();selectStep(Number(e.dataset.step))}}})
+all('.next')[0].onclick=()=>selectStep(step>=4?0:(step+1)%4)
+all('[data-case]').forEach(e=>e.onclick=()=>document.getElementById(e.dataset.case).showModal())
+all('dialog button').forEach(e=>e.onclick=()=>e.closest('dialog').close())
+</script>
 ```
