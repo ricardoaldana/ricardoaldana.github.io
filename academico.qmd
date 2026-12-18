@@ -3,6 +3,12 @@ title: "Perfil acadêmico"
 ---
 
 ```{=html}
+<style>
+.acad-id{background:white;color:#27344a;padding:24px max(5%,(100% - 1080px)/2);font:16px/1.55 "Segoe UI",Arial,sans-serif}
+.acad-id strong{display:block;font:24px Georgia,serif}
+.acad-id small{display:block;margin-top:3px;color:#526789;font-size:14px}
+</style>
+<header class="acad-id"><strong>Ricardo Aldana</strong>Gente, Cultura e Performance<small>Pesquisador UFSC · Mestrando · Economista</small></header>
 <div class="tm tm-claro">
 <p><span class="tm-tag">Sobre · Perfil acadêmico</span></p>
 <h1>Como as organizações aprendem, inovam e evoluem?</h1>
